@@ -1,1 +1,109 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+/* Class-based dark mode, toggled by ThemeProvider on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Semantic design tokens. Components use these (bg-surface, text-muted, …) rather than raw
+ * palette colors, so light/dark themes swap in one place.
+ */
+@theme inline {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Hebrew', 'Arial Hebrew', Arial, sans-serif;
+
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-bar: var(--bar);
+  --color-bar-track: var(--bar-track);
+  --color-admin: var(--admin);
+  --color-admin-soft: var(--admin-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-critical: var(--critical);
+  --color-critical-soft: var(--critical-soft);
+}
+
+:root {
+  --page: #f6f7f9;
+  --surface: #ffffff;
+  --surface-muted: #f1f3f6;
+  --surface-hover: #f5f7fa;
+  --border: #e4e7ec;
+  --border-strong: #cdd2da;
+  --fg: #151a21;
+  --muted: #5b6472;
+  --subtle: #8a93a0;
+  --accent: #1f62c9;
+  --accent-fg: #ffffff;
+  --accent-soft: #e8f0fc;
+  --bar: #257de0;
+  --bar-track: #e8eef7;
+  --admin: #a35a00;
+  --admin-soft: #fdf3e3;
+  --good: #006c10;
+  --good-soft: #e6f4e8;
+  --warning: #8a5a00;
+  --warning-soft: #fdf3dc;
+  --critical: #b8282a;
+  --critical-soft: #fbe9e9;
+}
+
+.dark {
+  --page: #0c0e12;
+  --surface: #15181e;
+  --surface-muted: #1c2027;
+  --surface-hover: #1f242c;
+  --border: #272c35;
+  --border-strong: #3a414c;
+  --fg: #eef1f5;
+  --muted: #a0a8b4;
+  --subtle: #747d8a;
+  --accent: #5b9cf0;
+  --accent-fg: #0c0e12;
+  --accent-soft: #17263d;
+  --bar: #338ced;
+  --bar-track: #1f2a3a;
+  --admin: #f0a54a;
+  --admin-soft: #2b2112;
+  --good: #53c556;
+  --good-soft: #142917;
+  --warning: #fbb315;
+  --warning-soft: #2b2310;
+  --critical: #eb6263;
+  --critical-soft: #301617;
+}
+
+@layer base {
+  html {
+    background-color: var(--page);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>newcarsprices</title>
+    <meta name="description" content="Israeli new car market dashboard — manufacturers, models, specifications and prices." />
+    <title>Israel Car Market</title>
+    <script>
+      // Apply saved theme and language before first paint to avoid a flash. Keys mirror src/utils/storage.ts.
+      try {
+        var t = localStorage.getItem('icm.theme')
+        var dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.classList.toggle('dark', dark)
+        if (localStorage.getItem('icm.locale') === 'he') {
+          document.documentElement.lang = 'he'
+          document.documentElement.dir = 'rtl'
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
