@@ -1,4 +1,4 @@
-import { mockManufacturers } from '../../data/mock'
+import { catalogBaselineModelIds, catalogManufacturers } from '../../data/catalog'
 import {
   computeMarketTotals,
   countModelsByCategory,
@@ -6,21 +6,21 @@ import {
   mostRecentModels,
   mostRecentPriceChanges,
 } from '../../utils/marketStats'
-import { mockResponse } from '../api/mockResponse'
+import { localResponse } from '../api/localResponse'
 import type { MarketService } from '../contracts'
-import { mockModelSummaries, mockPriceChanges } from '../mockRepository'
+import { localModelSummaries, localPriceChanges } from '../localRepository'
 
-export const mockMarketService: MarketService = {
+export const localMarketService: MarketService = {
   getSummary: () => {
-    const active = mockModelSummaries.filter((s) => s.status !== 'discontinued')
-    return mockResponse({
-      totals: computeMarketTotals(active, mockManufacturers.filter((m) => m.isActive).length),
+    const active = localModelSummaries.filter((s) => s.status !== 'discontinued')
+    return localResponse({
+      totals: computeMarketTotals(active, catalogManufacturers.filter((m) => m.isActive).length),
       modelsByPowertrain: countModelsByPowertrain(active),
       modelsByCategory: countModelsByCategory(active),
-      recentModels: mostRecentModels(active, 6),
-      recentPriceChanges: mostRecentPriceChanges(mockPriceChanges, 8),
+      // Models from a manufacturer's first collection run were already on sale; they are not "new".
+      recentModels: mostRecentModels(active.filter((s) => !catalogBaselineModelIds.has(s.id)), 6),
+      recentPriceChanges: mostRecentPriceChanges(localPriceChanges, 8),
       generatedAt: new Date().toISOString(),
-      isMockData: true,
     })
   },
 }

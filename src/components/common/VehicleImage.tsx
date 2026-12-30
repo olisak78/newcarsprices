@@ -34,7 +34,7 @@ const BODY: Record<Silhouette, { body: string; glass: string }> = {
 
 interface VehicleImageProps {
   image: VehicleImageData | null
-  category: BodyCategory
+  category: BodyCategory | null
   /** Accessible name used when no image exists. */
   label: string
   className?: string
@@ -46,9 +46,14 @@ interface VehicleImageProps {
  */
 export function VehicleImage({ image, category, label, className }: VehicleImageProps) {
   if (image) {
-    return <img src={image.url} alt={image.alt.en} loading="lazy" className={cn('object-cover', className)} />
+    // Manufacturer imagery is usually a transparent cut-out, so contain it on a neutral backdrop.
+    return (
+      <div className={cn('flex items-center justify-center bg-surface-muted', className)}>
+        <img src={image.url} alt={label} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-contain p-1" />
+      </div>
+    )
   }
-  const shape = BODY[SILHOUETTE_OF[category]]
+  const shape = BODY[category ? SILHOUETTE_OF[category] : 'hatch']
   return (
     <div role="img" aria-label={label} className={cn('flex items-center justify-center bg-surface-muted', className)}>
       <svg viewBox="0 0 240 96" className="w-3/4 max-w-56" aria-hidden>

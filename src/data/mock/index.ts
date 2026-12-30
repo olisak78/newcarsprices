@@ -1,6 +1,6 @@
 // MOCK DATA ENTRY POINT
 //
-// Only the mock service implementations (src/services/<domain>/mock*.ts) may import from this folder.
+// Only src/data/catalog.ts may import from this folder; services read the merged catalogue.
 // UI code must obtain data through the service layer so mocks can be swapped for the real API.
 export { mockManufacturers } from './manufacturers'
 export { mockVehicleModels, mockPriceHistory } from './vehicles'

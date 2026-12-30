@@ -1,5 +1,5 @@
 import type { EntityId, ISODateString, LocalizedText, Money } from './common'
-import type { DataSource } from './dataSource'
+import type { DataOrigin, DataSource } from './dataSource'
 import type { CollectionState } from './monitoring'
 import type { BodyCategory, Powertrain } from './vehicle'
 
@@ -44,4 +44,6 @@ export interface ManufacturerSummary extends Manufacturer {
   powertrains: Powertrain[]
   startingPrice: Money | null
   collection: ManufacturerCollectionSummary
+  /** Where this manufacturer's catalogue data currently comes from. */
+  dataOrigin: DataOrigin
 }

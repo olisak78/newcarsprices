@@ -1,6 +1,6 @@
 import type { EntityId, ISODateString, LocalizedText, Money, NumericRange } from './common'
 import type { DataProvenance } from './dataSource'
-import type { PriceHistoryEntry, VehiclePrice } from './pricing'
+import type { AdditionalCost, PriceHistoryEntry, VehiclePrice } from './pricing'
 import type { VehicleSpecifications } from './specifications'
 
 export const POWERTRAINS = ['petrol', 'diesel', 'mild_hybrid', 'hybrid', 'plug_in_hybrid', 'electric'] as const
@@ -57,11 +57,19 @@ export interface VehicleModel {
   manufacturerId: EntityId
   name: string
   modelYear: number | null
-  category: BodyCategory
+  /** Null when the source does not state the body type. */
+  category: BodyCategory | null
   status: VehicleModelStatus
   description: LocalizedText | null
   images: VehicleImage[]
   versions: VehicleVersion[]
+  /**
+   * "Starting from" price as advertised on a listing page. Used when individual trims
+   * have not been collected yet; trim prices take precedence when present.
+   */
+  listedStartingPrice: VehiclePrice | null
+  /** Official model page, when known. */
+  officialUrl: string | null
   /** When the system first detected the model on the Israeli market. */
   firstSeenAt: ISODateString
   updatedAt: ISODateString
@@ -86,10 +94,14 @@ export interface VehicleModelSummary {
   manufacturerSlug: string
   name: string
   modelYear: number | null
-  category: BodyCategory
+  category: BodyCategory | null
   status: VehicleModelStatus
   powertrains: Powertrain[]
   startingPrice: Money | null
+  /** Published extras for the starting price, e.g. licensing fee. */
+  startingPriceAdditionalCosts: AdditionalCost[]
+  startingPriceConditions: LocalizedText | null
+  officialUrl: string | null
   versionCount: number
   image: VehicleImage | null
   keySpecs: VehicleKeySpecs

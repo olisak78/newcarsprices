@@ -76,6 +76,32 @@ export const he: Record<MessageKey, string> = {
   'dashboard.manufacturers.title': 'יצרנים',
   'dashboard.manufacturers.startingFrom': 'החל מ-{price}',
 
+  'origin.automatic': 'נתוני אמת',
+  'origin.manual': 'הוזן ידנית',
+  'origin.mock': 'נתוני דמה',
+  'dataSource.bannerMixed': 'תצוגת נתונים משולבת — {live}: נתוני אמת שנאספו אוטומטית מהאתר הרשמי בישראל. שאר היצרנים מוצגים עם נתוני דמה להמחשה בלבד, שאינם מידע מאומת.',
+  'dataSource.bannerManufacturerMock': 'נתוני דמה להמחשה — הדגמים, המחירים והמפרטים של {name} המוצגים כאן אינם אמיתיים.',
+  'dataSource.bannerManufacturerLive': 'נתוני אמת שנאספו אוטומטית מ-{source} בתאריך {date}. המחירים כפי שפורסמו על ידי היבואן; יש לאמת מולו לפני רכישה.',
+
+  'manufacturer.officialWebsite': 'האתר הרשמי',
+  'manufacturer.distributor': 'יבואן: {name}',
+  'manufacturer.lastSuccess': 'עדכון מוצלח אחרון {date}',
+  'manufacturer.neverUpdated': 'טרם עודכן',
+  'manufacturer.modelsTitle': 'דגמים בשיווק',
+  'manufacturer.noModels': 'אין כרגע דגמים רשומים ליצרן זה.',
+  'manufacturer.notFoundTitle': 'היצרן לא נמצא',
+  'manufacturer.notFoundBody': 'לא קיים יצרן בכתובת זו.',
+  'manufacturer.backToDashboard': 'חזרה ללוח הבקרה',
+
+  'vehicle.startingFrom': 'החל מ-',
+  'vehicle.additionalCost': '{label}: +{amount}',
+  'vehicle.officialPage': 'עמוד הדגם הרשמי',
+  'vehicle.specsNotCollected': 'המפרט טרם נאסף',
+  'vehicle.seats': '{count} מושבים',
+  'vehicle.electricRange': 'טווח {range}',
+
+  'common.opensInNewTab': '(נפתח בכרטיסייה חדשה)',
+
   'collection.healthy': 'מעודכן',
   'collection.running': 'מתעדכן',
   'collection.incomplete': 'חלקי',
@@ -111,7 +137,7 @@ export const he: Record<MessageKey, string> = {
   'settings.appearance': 'מראה',
   'settings.language': 'שפה',
   'settings.dataSource': 'מקור נתונים',
-  'settings.dataSourceMock': 'נתוני דמה (פיתוח)',
+  'settings.dataSourceLocal': 'נתונים מקומיים — נתוני אמת שנאספו היכן שזמינים, ונתוני דמה בשאר',
   'settings.dataSourceApi': 'שרת API',
 
   'admin.notice': 'אזור ניהול — איסוף נתונים וניהול ידני של המידע.',

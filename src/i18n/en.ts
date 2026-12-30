@@ -74,6 +74,32 @@ export const en = {
   'dashboard.manufacturers.title': 'Manufacturers',
   'dashboard.manufacturers.startingFrom': 'From {price}',
 
+  'origin.automatic': 'Live data',
+  'origin.manual': 'Manual entry',
+  'origin.mock': 'Mock data',
+  'dataSource.bannerMixed': 'Mixed data preview — {live}: real data collected automatically from the official Israeli website. All other manufacturers show illustrative mock data, not verified real-world information.',
+  'dataSource.bannerManufacturerMock': 'Illustrative mock data — the {name} models, prices and specifications shown here are not real.',
+  'dataSource.bannerManufacturerLive': 'Real data collected automatically from {source} on {date}. Prices are as published by the distributor; confirm with them before buying.',
+
+  'manufacturer.officialWebsite': 'Official website',
+  'manufacturer.distributor': 'Distributor: {name}',
+  'manufacturer.lastSuccess': 'Last successful update {date}',
+  'manufacturer.neverUpdated': 'Not updated yet',
+  'manufacturer.modelsTitle': 'Models on sale',
+  'manufacturer.noModels': 'No models are currently listed for this manufacturer.',
+  'manufacturer.notFoundTitle': 'Manufacturer not found',
+  'manufacturer.notFoundBody': 'There is no manufacturer at this address.',
+  'manufacturer.backToDashboard': 'Back to dashboard',
+
+  'vehicle.startingFrom': 'Starting from',
+  'vehicle.additionalCost': '{label}: +{amount}',
+  'vehicle.officialPage': 'Official page',
+  'vehicle.specsNotCollected': 'Specifications not collected yet',
+  'vehicle.seats': '{count} seats',
+  'vehicle.electricRange': '{range} range',
+
+  'common.opensInNewTab': '(opens in a new tab)',
+
   'collection.healthy': 'Up to date',
   'collection.running': 'Updating',
   'collection.incomplete': 'Incomplete',
@@ -109,7 +135,7 @@ export const en = {
   'settings.appearance': 'Appearance',
   'settings.language': 'Language',
   'settings.dataSource': 'Data source',
-  'settings.dataSourceMock': 'Mock data (development)',
+  'settings.dataSourceLocal': 'Bundled data — collected real data where available, mock data elsewhere',
   'settings.dataSourceApi': 'Backend API',
 
   'admin.notice': 'Administration area — data collection and manual data management.',

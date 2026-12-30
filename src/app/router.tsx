@@ -3,9 +3,9 @@ import { AdminLayout } from '../components/layout/AdminLayout'
 import { AppLayout } from '../components/layout/AppLayout'
 import { DashboardPage } from '../pages/DashboardPage'
 import { NotFoundPage } from '../pages/NotFoundPage'
+import { ManufacturerDetailsPage } from '../pages/ManufacturerDetailsPage'
 import {
   ComparePage,
-  ManufacturerDetailsPage,
   ManufacturersPage,
   MonitoringPage,
   VehicleDetailsPage,

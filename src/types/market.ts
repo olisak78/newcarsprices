@@ -28,6 +28,4 @@ export interface MarketSummary {
   recentModels: VehicleModelSummary[]
   recentPriceChanges: PriceChange[]
   generatedAt: ISODateString
-  /** True when the summary is built from mock data. */
-  isMockData: boolean
 }

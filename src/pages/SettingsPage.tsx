@@ -82,7 +82,7 @@ export function SettingsPage() {
       </SettingsSection>
       <SettingsSection title={t('settings.dataSource')}>
         <p className="text-sm text-fg">
-          {serviceConfig.mode === 'mock' ? t('settings.dataSourceMock') : t('settings.dataSourceApi')}
+          {serviceConfig.mode === 'local' ? t('settings.dataSourceLocal') : t('settings.dataSourceApi')}
         </p>
         <p className="mt-1 font-mono text-xs text-muted" dir="ltr">
           VITE_DATA_SOURCE={serviceConfig.mode}

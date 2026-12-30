@@ -6,6 +6,7 @@ import type { ManufacturerSummary } from '../../types'
 import { localize } from '../../utils/localize'
 import { Card, CardHeader } from '../common/Card'
 import { CollectionStatusBadge } from '../common/CollectionStatusBadge'
+import { DataOriginBadge } from '../common/DataOriginBadge'
 import { ManufacturerLogo } from '../common/ManufacturerLogo'
 
 function ManufacturerTile({ manufacturer: m }: { manufacturer: ManufacturerSummary }) {
@@ -19,10 +20,11 @@ function ManufacturerTile({ manufacturer: m }: { manufacturer: ManufacturerSumma
       >
         <div className="flex items-center gap-3">
           <ManufacturerLogo name={m.name.en} logoUrl={m.logoUrl} brandColor={m.brandColor} />
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-semibold text-fg">{name}</p>
             <p className="text-xs text-muted">{plural('common.models', m.modelCount)}</p>
           </div>
+          <DataOriginBadge origin={m.dataOrigin} />
         </div>
         <div className="mt-auto flex flex-wrap items-center justify-between gap-2">
           <span className="text-xs text-muted tabular-nums">

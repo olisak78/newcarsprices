@@ -9,7 +9,6 @@ function Placeholder({ titleKey }: { titleKey: MessageKey }) {
 }
 
 export const ManufacturersPage = () => <Placeholder titleKey="nav.manufacturers" />
-export const ManufacturerDetailsPage = () => <Placeholder titleKey="nav.manufacturers" />
 export const VehiclesPage = () => <Placeholder titleKey="nav.vehicles" />
 export const VehicleDetailsPage = () => <Placeholder titleKey="nav.vehicles" />
 export const ComparePage = () => <Placeholder titleKey="nav.compare" />

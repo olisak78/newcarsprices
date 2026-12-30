@@ -1,21 +1,19 @@
-import { mockPriceHistory, mockVehicleModels } from '../../data/mock'
+import { catalogPriceHistory, catalogVehicleModels } from '../../data/catalog'
 import { applyVehicleQuery } from '../../utils/vehicleQuery'
 import { ApiError } from '../api/ApiError'
-import { mockResponse } from '../api/mockResponse'
+import { localResponse } from '../api/localResponse'
 import type { VehicleService } from '../contracts'
-import { mockModelSummaries } from '../mockRepository'
+import { localModelSummaries } from '../localRepository'
 
-export const mockVehicleService: VehicleService = {
-  list: (query) => mockResponse(applyVehicleQuery(mockModelSummaries, query)),
+export const localVehicleService: VehicleService = {
+  list: (query) => localResponse(applyVehicleQuery(localModelSummaries, query)),
   getById: async (id) => {
-    const model = mockVehicleModels.find((m) => m.id === id)
+    const model = catalogVehicleModels.find((m) => m.id === id)
     if (!model) throw ApiError.notFound('Vehicle model')
-    return mockResponse(model)
+    return localResponse(model)
   },
   getPriceHistory: async (id) => {
-    const model = mockVehicleModels.find((m) => m.id === id)
-    if (!model) throw ApiError.notFound('Vehicle model')
-    const versionIds = new Set(model.versions.map((v) => v.id))
-    return mockResponse({ modelId: id, entries: mockPriceHistory.filter((e) => versionIds.has(e.versionId)) })
+    if (!catalogVehicleModels.some((m) => m.id === id)) throw ApiError.notFound('Vehicle model')
+    return localResponse({ modelId: id, entries: catalogPriceHistory.filter((e) => e.modelId === id) })
   },
 }

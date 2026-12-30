@@ -1,10 +1,11 @@
-import type { Manufacturer, Money, VehicleModel, VehicleModelSummary, VehicleVersion } from '../types'
+import type { Manufacturer, VehicleModel, VehicleModelSummary, VehiclePrice } from '../types'
 import { rangeOf, uniqueValues } from './range'
 
-export function getStartingPrice(versions: readonly VehicleVersion[]): Money | null {
-  const prices = versions.filter((v) => v.isAvailable && v.price).map((v) => v.price!.listPrice)
-  if (prices.length === 0) return null
-  return prices.reduce((min, p) => (p.amount < min.amount ? p : min))
+/** Cheapest available trim price; falls back to the advertised listing price when no trims are known. */
+export function getStartingPrice(model: Pick<VehicleModel, 'versions' | 'listedStartingPrice'>): VehiclePrice | null {
+  const trimPrices = model.versions.filter((v) => v.isAvailable).flatMap((v) => (v.price ? [v.price] : []))
+  if (trimPrices.length === 0) return model.listedStartingPrice
+  return trimPrices.reduce((min, p) => (p.listPrice.amount < min.listPrice.amount ? p : min))
 }
 
 const firstKnown = <T>(values: ReadonlyArray<T | null | undefined>): T | null =>
@@ -13,6 +14,7 @@ const firstKnown = <T>(values: ReadonlyArray<T | null | undefined>): T | null =>
 /** Derives the lightweight list representation of a model. Mirrors what the backend should return. */
 export function toVehicleModelSummary(model: VehicleModel, manufacturer: Manufacturer): VehicleModelSummary {
   const specs = model.versions.map((v) => v.specifications)
+  const startingPrice = getStartingPrice(model)
   return {
     id: model.id,
     slug: model.slug,
@@ -24,7 +26,10 @@ export function toVehicleModelSummary(model: VehicleModel, manufacturer: Manufac
     category: model.category,
     status: model.status,
     powertrains: uniqueValues(model.versions.map((v) => v.powertrain)),
-    startingPrice: getStartingPrice(model.versions),
+    startingPrice: startingPrice?.listPrice ?? null,
+    startingPriceAdditionalCosts: startingPrice?.additionalCosts ?? [],
+    startingPriceConditions: startingPrice?.conditions ?? null,
+    officialUrl: model.officialUrl,
     versionCount: model.versions.length,
     image: model.images[0] ?? null,
     keySpecs: {

@@ -129,10 +129,10 @@ export function defineModel(manufacturer: Manufacturer, input: MockModelInput): 
     const id = `${modelId}-${slugify(v.name)}`
     const validFrom = v.priceValidFrom ?? input.updatedAt
     for (const [effectiveFrom, amount] of v.previousPrices ?? []) {
-      priceHistory.push({ versionId: id, price: ils(amount), effectiveFrom, recordedAt: effectiveFrom, origin: 'mock' })
+      priceHistory.push({ modelId, versionId: id, price: ils(amount), effectiveFrom, recordedAt: effectiveFrom, origin: 'mock' })
     }
     if (v.price !== null) {
-      priceHistory.push({ versionId: id, price: ils(v.price), effectiveFrom: validFrom, recordedAt: validFrom, origin: 'mock' })
+      priceHistory.push({ modelId, versionId: id, price: ils(v.price), effectiveFrom: validFrom, recordedAt: validFrom, origin: 'mock' })
     }
     return {
       id,
@@ -148,6 +148,7 @@ export function defineModel(manufacturer: Manufacturer, input: MockModelInput): 
               validFrom,
               validUntil: null,
               additionalCosts: [],
+              conditions: null,
               provenance: mockProvenance(sourceUrl, input.updatedAt),
             },
       specifications: buildSpecs(input.baseSpecs, v, input.baseEquipment),
@@ -168,6 +169,8 @@ export function defineModel(manufacturer: Manufacturer, input: MockModelInput): 
       description: input.description ?? null,
       images: [],
       versions,
+      listedStartingPrice: null,
+      officialUrl: null,
       firstSeenAt: input.firstSeenAt,
       updatedAt: input.updatedAt,
       provenance: mockProvenance(sourceUrl, input.updatedAt),

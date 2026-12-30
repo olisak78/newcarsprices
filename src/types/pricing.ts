@@ -16,12 +16,18 @@ export interface VehiclePrice {
   validFrom: ISODateString
   validUntil: ISODateString | null
   additionalCosts: AdditionalCost[]
+  /** Conditions published next to the price, e.g. "now with an online discount". */
+  conditions: LocalizedText | null
   provenance: DataProvenance
 }
 
-/** One point in a version's price history. Entries are append-only. */
+/**
+ * One point in a price history. Entries are append-only.
+ * `versionId` is null when the source only publishes a model-level "starting from" price.
+ */
 export interface PriceHistoryEntry {
-  versionId: EntityId
+  modelId: EntityId
+  versionId: EntityId | null
   price: Money
   effectiveFrom: ISODateString
   recordedAt: ISODateString
@@ -34,8 +40,8 @@ export interface PriceChange {
   manufacturerName: LocalizedText
   modelId: EntityId
   modelName: string
-  versionId: EntityId
-  versionName: string
+  versionId: EntityId | null
+  versionName: string | null
   previousPrice: Money
   currentPrice: Money
   changedAt: ISODateString

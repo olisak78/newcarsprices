@@ -38,7 +38,7 @@ export function PriceChangesCard({ changes }: { changes: PriceChange[] }) {
                     <Link to={paths.vehicle(c.modelId)} className="font-medium text-fg hover:text-accent">
                       {localize(c.manufacturerName, locale)} {c.modelName}
                     </Link>
-                    <p className="text-xs text-muted">{c.versionName}</p>
+                    {c.versionName && <p className="text-xs text-muted">{c.versionName}</p>}
                   </td>
                   <td className="px-5 py-3 text-end text-muted tabular-nums line-through decoration-subtle/60">
                     {format.money(c.previousPrice)}

@@ -24,7 +24,7 @@ export function applyVehicleQuery(items: readonly VehicleModelSummary[], query: 
   const filtered = items.filter((s) => {
     if (!query.includeDiscontinued && s.status === 'discontinued') return false
     if (query.manufacturerIds?.length && !query.manufacturerIds.includes(s.manufacturerId)) return false
-    if (query.categories?.length && !query.categories.includes(s.category)) return false
+    if (query.categories?.length && (s.category === null || !query.categories.includes(s.category))) return false
     if (query.powertrains?.length && !s.powertrains.some((p) => query.powertrains!.includes(p))) return false
     const price = s.startingPrice?.amount
     if (query.minPrice !== undefined && (price === undefined || price < query.minPrice)) return false

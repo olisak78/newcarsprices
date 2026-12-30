@@ -5,16 +5,17 @@ import { ManufacturersOverview } from '../components/dashboard/ManufacturersOver
 import { MarketStatsGrid } from '../components/dashboard/MarketStatsGrid'
 import { PriceChangesCard } from '../components/dashboard/PriceChangesCard'
 import { RecentModelsCard } from '../components/dashboard/RecentModelsCard'
-import { MockDataBanner } from '../components/common/MockDataBanner'
+import { CatalogueSourceBanner } from '../components/common/DataSourceBanner'
 import { PageHeader } from '../components/common/PageHeader'
 import { Card } from '../components/common/Card'
 import { ErrorState } from '../components/common/States'
 import { useLocale } from '../hooks/useLocale'
 import { useManufacturers } from '../hooks/useManufacturers'
 import { useMarketSummary } from '../hooks/useMarketSummary'
+import { localize } from '../utils/localize'
 
 export function DashboardPage() {
-  const { t, format } = useLocale()
+  const { t, locale, format } = useLocale()
   const summary = useMarketSummary()
   const manufacturers = useManufacturers()
 
@@ -33,7 +34,11 @@ export function DashboardPage() {
         description={t('dashboard.subtitle')}
         meta={summary.data && t('dashboard.generatedAt', { date: format.dateTime(summary.data.generatedAt) })}
       />
-      <MockDataBanner />
+      {manufacturers.status === 'success' && (
+        <CatalogueSourceBanner
+          liveManufacturerNames={manufacturers.data.filter((m) => m.dataOrigin === 'automatic').map((m) => localize(m.name, locale))}
+        />
+      )}
 
       {summary.status === 'loading' && <DashboardSkeleton />}
       {summary.status === 'error' && (

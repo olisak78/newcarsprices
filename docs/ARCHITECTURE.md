@@ -1,7 +1,9 @@
 # Architecture
 
-Frontend for an Israeli new-car market intelligence platform. The backend does not exist yet;
-the frontend runs on mock data behind a service layer designed to be swapped for a real API.
+Frontend for an Israeli new-car market intelligence platform. The backend does not exist yet.
+The frontend runs on **bundled local data** behind a service layer designed to be swapped for a real API.
+That local data is real collected data for manufacturers that have been rolled out (currently **Mazda**)
+and mock data for everyone else.
 
 ## Layers
 
@@ -9,8 +11,9 @@ the frontend runs on mock data behind a service layer designed to be swapped for
 UI (pages/, components/)          ← never imports data/mock
   │ hooks (useMarketSummary, …)   ← useAsync + a service call
   ▼
-services/index.ts                 ← the single mock/API switch (VITE_DATA_SOURCE)
-  ├─ */mock*Service.ts  → services/mockRepository.ts → data/mock/
+services/index.ts                 ← the single local/API switch (VITE_DATA_SOURCE)
+  ├─ */local*Service.ts → services/localRepository.ts → data/catalog.ts ─┬─ data/collected/*.json (real)
+  │                                                                       └─ data/mock/ (mock)
   └─ */http*Service.ts  → services/api/httpClient.ts → backend
   ▲
 types/                            ← shared domain model (backend-ready)
@@ -19,17 +22,23 @@ utils/                            ← pure domain logic (summaries, price change
 
 Rules:
 
-- Components get data **only** through hooks and services, never from `data/mock` directly.
+- Components get data **only** through hooks and services, never from `data/` directly.
+- `data/catalog.ts` is the only consumer of `data/mock` and `data/collected`. When a collected snapshot exists
+  for a manufacturer, it replaces that manufacturer's mock models, price history and collection status.
 - Business logic (aggregation, price-change detection, filtering, sorting) lives in `utils/`, not in components.
   The mock services use the same functions the backend is expected to mirror.
-- All mock records carry `provenance.origin = 'mock'`, and the UI shows a banner while `VITE_DATA_SOURCE=mock`.
+- Every record carries `provenance.origin` (`automatic` / `manual` / `mock`). The UI shows a data-origin badge on
+  manufacturers and models, plus banners naming which manufacturers are real.
 
 ## Folder map
 
 | Path | Purpose |
 |---|---|
 | `src/types/` | Domain model: `Manufacturer`, `VehicleModel` → `VehicleVersion` → `VehicleSpecifications`, `VehiclePrice`, `PriceHistoryEntry`, `DataProvenance`, `DataCollectionStatus/Log`, `Notification`, `MarketSummary` |
-| `src/data/mock/` | Mock catalogue (one file per manufacturer, mirroring future adapters), monitoring mocks, builders |
+| `src/data/mock/` | Mock catalogue (one file per manufacturer), monitoring mocks, builders |
+| `src/data/collected/` | Real snapshots written by the collector (`<manufacturer>.json`, auto-discovered) |
+| `src/data/catalog.ts` | Merges collected and mock data per manufacturer |
+| `collector/` | Node collector: adapters, polite HTTP, robots.txt, XPath, validation, snapshot pipeline |
 | `src/services/` | Contracts (`contracts.ts`), mock and HTTP implementations, endpoint map, HTTP client, `ApiError` |
 | `src/hooks/` | `useAsync` (loading/error/reload with stale-response protection), data hooks, `useLocale`, `useTheme` |
 | `src/context/` | Theme (light/dark/system) and locale (en/he, LTR/RTL, typed `t()`, `plural()`, Intl formatters) |
@@ -46,7 +55,13 @@ Rules:
 - **Missing data stays missing.** Spec fields are optional or nullable, and the UI shows "Not available" instead of guessing.
 - **Provenance everywhere.** `DataProvenance` records origin (automatic/manual/mock), source URL, extraction status,
   and the last extraction and verification dates.
-- **Price history.** `PriceHistoryEntry` is append-only per version. `PriceChange` is derived from consecutive entries.
+- **Listing prices.** When a source only publishes a model-level "starting from" price (as Mazda's listing page does),
+  it is stored in `VehicleModel.listedStartingPrice`, with no invented trims. Trim prices take precedence once collected.
+  Published extras (licensing fee) are `additionalCosts`, and promo text ("online discount") is `conditions`.
+- **Unknown stays unknown.** `category` is nullable, and a model with no collected trims has no powertrain, so it is
+  not counted in the powertrain breakdown until that data is collected.
+- **Price history.** `PriceHistoryEntry` is append-only per version, or per model for listing prices.
+  `PriceChange` is derived from consecutive entries.
 - **Equipment codes.** `EquipmentItem.code` is a normalized cross-manufacturer key (e.g. `aeb`, `adaptive_cruise`)
   so comparisons can line up features from different manufacturers.
 - **Israeli specifics.** `SafetyRatings.israeliSafetyLevel` (0–8) and `pollutionGrade` (1–15).
@@ -72,16 +87,53 @@ Paths are relative to `VITE_API_BASE_URL`. The source of truth is `src/services/
 Manual editing endpoints (create/update manufacturer, model, version and price; image upload; mark verified;
 disable a model) will be specified in Phase 4. `httpClient` already exposes `post`/`put`/`patch`.
 
+## Real data collection (collector/)
+
+```bash
+npm run collect:mazda          # or: npm run collect -- mazda
+```
+
+Pipeline for one run:
+
+1. **Fetch.** `collector/http.ts` checks robots.txt, identifies itself honestly, throttles requests (≥2 s per host),
+   applies a timeout and retries only on 5xx/429.
+2. **Extract.** The manufacturer adapter (`collector/adapters/<id>.ts`) parses HTML with jsdom and XPath.
+   Mazda reads https://mazda.co.il/models. Its selectors are generalized from the reference XPaths: price and fee are
+   matched by their Hebrew labels, not by position. Cards rendered twice are deduplicated by Mazda's model id.
+3. **Validate.** `collector/validate.ts` checks for no cards or a large drop in model count (structure changed),
+   missing names, missing prices, prices outside ₪40k–₪3M, more than a 35% price change between runs, and
+   conflicting duplicates.
+4. **Publish or hold.** If there are no critical issues, the snapshot is updated: new, removed (marked
+   `discontinued`) and changed models are detected, and price history is appended. If there are critical
+   issues, the previous published data is kept and only the run log and status are updated
+   (`needs_attention`). Fetch failures are recorded as `failed`.
+5. **Write.** The result goes to `src/data/collected/<id>.json` (`CollectedManufacturerSnapshot`).
+   Re-running with no changes on the site is a no-op apart from timestamps.
+
+Models from a manufacturer's first run form the **baseline**. They were already on sale, so they are not listed as
+"recently added". Images are referenced from the manufacturer's CDN (`api.mazda.co.il`), not copied.
+
+Adding the next manufacturer:
+
+1. Write an adapter in `collector/adapters/` and register it in `collector/adapters/index.ts`.
+2. Run the collector.
+
+No frontend change is needed.
+
 ## Switching to the real backend
 
 1. Implement the endpoints above.
 2. Set `VITE_DATA_SOURCE=api` and `VITE_API_BASE_URL=…` (see `.env.example`).
-3. Optionally, remove the mock services from the registry in `src/services/index.ts` so they are not bundled.
+3. Move `collector/` into the backend as its collection service. Its adapters, validation and snapshot logic are
+   backend code already; only the storage (JSON file → database) changes.
+4. Optionally, remove the local services from the registry in `src/services/index.ts` so they are not bundled.
 
 ## Roadmap
 
 - [x] Phase 1: architecture, routing, layout, theming, i18n/RTL, types, mock data, service layer
 - [x] Dashboard
+- [x] Real data: Mazda listing (name, image, starting price, licensing fee, promo conditions)
+- [x] Manufacturer details page
 - [ ] Phase 2: manufacturers list and details, vehicles list and details, search, sort and filter
 - [ ] Phase 3: comparison
 - [ ] Phase 4: monitoring, notifications, manual editing UI

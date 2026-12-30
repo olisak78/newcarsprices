@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "manufacturerId": "mazda",
+  "adapterId": "mazda-il",
+  "sourceUrl": "https://mazda.co.il/models",
+  "baselineCollectedAt": "2026-12-30T14:36:07.478Z",
+  "publishedAt": "2026-12-30T14:36:17.853Z",
+  "models": [
+    {
+      "id": "mazda-1004",
+      "slug": "electric-mazda-cx-6e",
+      "manufacturerId": "mazda",
+      "name": "Electric MAZDA CX-6e",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://api.mazda.co.il/Uploads//New/CX-6e/%D7%93%D7%92%D7%9D/40794-Mazda-Carousel-Degemim-Mazda-CX-6e.png",
+          "alt": {
+            "en": "Electric MAZDA CX-6e"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://mazda.co.il/models"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 179900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-30T14:36:07.478Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": {
+          "en": "Now with an online discount",
+          "he": "עכשיו בהנחת אונליין"
+        },
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://mazda.co.il/models",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "officialUrl": "https://www.mazda.co.il/model/1004/ALL-ELECTRIC%20MAZDA%20CX-6e",
+      "firstSeenAt": "2026-12-30T14:36:07.478Z",
+      "updatedAt": "2026-12-30T14:36:07.478Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://mazda.co.il/models",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "mazda-1005",
+      "slug": "new-mazda-cx-5",
+      "manufacturerId": "mazda",
+      "name": "New MAZDA CX-5",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://api.mazda.co.il/Uploads//New/CX-5%202026/%D7%AA%D7%9E%D7%95%D7%A0%D7%AA%20%D7%93%D7%92%D7%9D/40298-Mazda-Carousel-Degemim-Mazda-CX-5-2026-46V.png",
+          "alt": {
+            "en": "New MAZDA CX-5"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://mazda.co.il/models"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 189900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-30T14:36:07.478Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2786,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": {
+          "en": "Now with an online discount",
+          "he": "עכשיו בהנחת אונליין"
+        },
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://mazda.co.il/models",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "officialUrl": "https://www.mazda.co.il/model/1005/all-new-mazda-cx-5",
+      "firstSeenAt": "2026-12-30T14:36:07.478Z",
+      "updatedAt": "2026-12-30T14:36:07.478Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://mazda.co.il/models",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "mazda-1001",
+      "slug": "mazda-cx-90",
+      "manufacturerId": "mazda",
+      "name": "MAZDA CX-90",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://api.mazda.co.il/Uploads//New/CX-90%202026/360/PURE%20BLACK/%D7%90%D7%93%D7%95%D7%9D%20%D7%A2%D7%A9%D7%99%D7%A8%20%D7%A0%D7%95%D7%A6%D7%A5/CX-90_KKN5_KMNPNA2_46V_KH3_EXT_360_24_TransparentPNG_0004.png",
+          "alt": {
+            "en": "MAZDA CX-90"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://mazda.co.il/models"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 254900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-30T14:36:07.478Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 3899,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": {
+          "en": "Now with an online discount",
+          "he": "עכשיו בהנחת אונליין"
+        },
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://mazda.co.il/models",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "officialUrl": "https://www.mazda.co.il/model/1001/mazda-cx-90",
+      "firstSeenAt": "2026-12-30T14:36:07.478Z",
+      "updatedAt": "2026-12-30T14:36:07.478Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://mazda.co.il/models",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "mazda-2",
+      "slug": "mazda3-hatchback",
+      "manufacturerId": "mazda",
+      "name": "MAZDA3 HATCHBACK",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://api.mazda.co.il/Uploads//New/3%20hatch/%D7%93%D7%92%D7%9D/38300-Mazda-Carousel-DegemimMazda3_hatchback.png",
+          "alt": {
+            "en": "MAZDA3 HATCHBACK"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://mazda.co.il/models"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 184900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-30T14:36:07.478Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": {
+          "en": "Now with an online discount",
+          "he": "עכשיו בהנחת אונליין"
+        },
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://mazda.co.il/models",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "officialUrl": "https://www.mazda.co.il/model/2/mazda3-hatchback",
+      "firstSeenAt": "2026-12-30T14:36:07.478Z",
+      "updatedAt": "2026-12-30T14:36:07.478Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://mazda.co.il/models",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "mazda-3",
+      "slug": "mazda3-sedan",
+      "manufacturerId": "mazda",
+      "name": "MAZDA3 SEDAN",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://api.mazda.co.il/Uploads//New/3%20SDN/%D7%93%D7%92%D7%9D/36034-Mazda-Carousel-DegemimMazda3_sedan.png",
+          "alt": {
+            "en": "MAZDA3 SEDAN"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://mazda.co.il/models"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 169900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-30T14:36:07.478Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": {
+          "en": "Now with an online discount",
+          "he": "עכשיו בהנחת אונליין"
+        },
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://mazda.co.il/models",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "officialUrl": "https://www.mazda.co.il/model/3/mazda3-sedan",
+      "firstSeenAt": "2026-12-30T14:36:07.478Z",
+      "updatedAt": "2026-12-30T14:36:07.478Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://mazda.co.il/models",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-30T14:36:17.853Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    }
+  ],
+  "priceHistory": [
+    {
+      "modelId": "mazda-1004",
+      "versionId": null,
+      "price": {
+        "amount": 179900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-30T14:36:07.478Z",
+      "recordedAt": "2026-12-30T14:36:07.478Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "mazda-1005",
+      "versionId": null,
+      "price": {
+        "amount": 189900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-30T14:36:07.478Z",
+      "recordedAt": "2026-12-30T14:36:07.478Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "mazda-1001",
+      "versionId": null,
+      "price": {
+        "amount": 254900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-30T14:36:07.478Z",
+      "recordedAt": "2026-12-30T14:36:07.478Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "mazda-2",
+      "versionId": null,
+      "price": {
+        "amount": 184900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-30T14:36:07.478Z",
+      "recordedAt": "2026-12-30T14:36:07.478Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "mazda-3",
+      "versionId": null,
+      "price": {
+        "amount": 169900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-30T14:36:07.478Z",
+      "recordedAt": "2026-12-30T14:36:07.478Z",
+      "origin": "automatic"
+    }
+  ],
+  "status": {
+    "manufacturerId": "mazda",
+    "adapterId": "mazda-il",
+    "state": "healthy",
+    "lastAttemptAt": "2026-12-30T14:36:17.853Z",
+    "lastSuccessAt": "2026-12-30T14:36:17.853Z",
+    "nextScheduledAt": "2026-12-31T14:36:17.853Z",
+    "modelsFound": 5,
+    "openIssueCount": 0,
+    "requiresManualIntervention": false
+  },
+  "lastRun": {
+    "id": "mazda-il-20261230T143615493Z",
+    "manufacturerId": "mazda",
+    "adapterId": "mazda-il",
+    "startedAt": "2026-12-30T14:36:15.493Z",
+    "finishedAt": "2026-12-30T14:36:17.853Z",
+    "status": "success",
+    "modelsExtracted": 5,
+    "versionsExtracted": 0,
+    "changes": {
+      "newModels": 0,
+      "removedModels": 0,
+      "priceChanges": 0,
+      "specificationChanges": 0
+    },
+    "issues": [],
+    "published": true
+  }
+}

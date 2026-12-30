@@ -1,28 +1,30 @@
 import type { Manufacturer, PriceChange, PriceHistoryEntry, VehicleModel } from '../types'
 
-/** Detects consecutive price changes per version from an append-only price history. */
+/** Groups entries per version, or per model when the source only publishes a model-level price. */
+const seriesKey = (e: PriceHistoryEntry) => e.versionId ?? `model:${e.modelId}`
+
+/** Detects consecutive price changes per price series from an append-only price history. */
 export function detectPriceChanges(
   history: readonly PriceHistoryEntry[],
   models: readonly VehicleModel[],
   manufacturers: readonly Manufacturer[],
 ): PriceChange[] {
-  const versionIndex = new Map(
-    models.flatMap((model) => model.versions.map((version) => [version.id, { model, version }] as const)),
-  )
+  const modelIndex = new Map(models.map((m) => [m.id, m]))
   const manufacturerIndex = new Map(manufacturers.map((m) => [m.id, m]))
 
-  const byVersion = new Map<string, PriceHistoryEntry[]>()
+  const bySeries = new Map<string, PriceHistoryEntry[]>()
   for (const entry of history) {
-    const list = byVersion.get(entry.versionId) ?? []
-    list.push(entry)
-    byVersion.set(entry.versionId, list)
+    const key = seriesKey(entry)
+    bySeries.set(key, [...(bySeries.get(key) ?? []), entry])
   }
 
   const changes: PriceChange[] = []
-  for (const [versionId, entries] of byVersion) {
-    const ref = versionIndex.get(versionId)
-    const manufacturer = ref && manufacturerIndex.get(ref.model.manufacturerId)
-    if (!ref || !manufacturer) continue
+  for (const entries of bySeries.values()) {
+    const { modelId, versionId } = entries[0]
+    const model = modelIndex.get(modelId)
+    const manufacturer = model && manufacturerIndex.get(model.manufacturerId)
+    if (!model || !manufacturer) continue
+    const version = versionId ? model.versions.find((v) => v.id === versionId) : undefined
     const sorted = [...entries].sort((a, b) => a.effectiveFrom.localeCompare(b.effectiveFrom))
     for (let i = 1; i < sorted.length; i++) {
       const previous = sorted[i - 1]
@@ -31,10 +33,10 @@ export function detectPriceChanges(
       changes.push({
         manufacturerId: manufacturer.id,
         manufacturerName: manufacturer.name,
-        modelId: ref.model.id,
-        modelName: ref.model.name,
+        modelId: model.id,
+        modelName: model.name,
         versionId,
-        versionName: ref.version.name,
+        versionName: version?.name ?? null,
         previousPrice: previous.price,
         currentPrice: current.price,
         changedAt: current.effectiveFrom,
