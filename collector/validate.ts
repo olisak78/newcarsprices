@@ -85,6 +85,15 @@ export function validate(
         field: 'startingPrice',
       })
     }
+    if (model.publishedTotalPrice !== null && model.licensingFee !== null && model.publishedTotalPrice !== model.startingPrice + model.licensingFee) {
+      issues.push({
+        code: 'suspicious_price',
+        severity: 'critical',
+        message: `Published total ₪${model.publishedTotalPrice} for "${model.name}" ≠ price ₪${model.startingPrice} + fee ₪${model.licensingFee}; parsing may be wrong.`,
+        modelId,
+        field: 'startingPrice',
+      })
+    }
     if (model.licensingFee === null) {
       issues.push({ code: 'missing_specification', severity: 'info', message: `No licensing fee found for "${model.name}".`, modelId, field: 'licensingFee' })
     }

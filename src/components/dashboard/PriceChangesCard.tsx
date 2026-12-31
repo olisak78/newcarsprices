@@ -36,7 +36,7 @@ export function PriceChangesCard({ changes }: { changes: PriceChange[] }) {
                 <tr key={`${c.versionId}-${c.changedAt}`} className="transition-colors hover:bg-surface-hover">
                   <td className="px-5 py-3">
                     <Link to={paths.vehicle(c.modelId)} className="font-medium text-fg hover:text-accent">
-                      {localize(c.manufacturerName, locale)} {c.modelName}
+                      {localize(c.manufacturerName, locale)} <bdi dir="auto">{c.modelName}</bdi>
                     </Link>
                     {c.versionName && <p className="text-xs text-muted">{c.versionName}</p>}
                   </td>

@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 1,
+  "manufacturerId": "toyota",
+  "adapterId": "toyota-il",
+  "sourceUrl": "https://www.toyota.co.il/new-cars",
+  "baselineCollectedAt": "2026-12-31T07:58:43.444Z",
+  "publishedAt": "2026-12-31T07:58:43.444Z",
+  "models": [
+    {
+      "id": "toyota-yaris-cross",
+      "slug": "yaris-cross",
+      "manufacturerId": "toyota",
+      "name": "יאריס קרוס",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/e01cfef7-bf4e-43d9-8cbf-e4ae2a5bcf27/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "יאריס קרוס"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 159990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2076,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/yaris-cross",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-rav4",
+      "slug": "rav4",
+      "manufacturerId": "toyota",
+      "name": "ראב4",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/951eeac1-0f44-4a9e-89a6-c9eb3f45e1a7/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "ראב4"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 219990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2786,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/rav4",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-toyota-c-hr-plus",
+      "slug": "toyota-c-hr-plus",
+      "manufacturerId": "toyota",
+      "name": "Toyota C-HR+",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/8d56380c-8704-4663-b269-0fd14829347a/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "Toyota C-HR+"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 179990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "electric"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/toyota-c-hr-plus",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-proace-verso",
+      "slug": "proace-verso",
+      "manufacturerId": "toyota",
+      "name": "Proace Verso",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/3e4a9a8f-07f3-4461-a74d-00418733d7a6/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "Proace Verso"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 284990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 3899,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "diesel"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/proace-verso",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-aygo-x",
+      "slug": "aygo-x",
+      "manufacturerId": "toyota",
+      "name": "Aygo X",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/3a52e95f-102d-4cc6-a10e-99b212bc6bdf/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "Aygo X"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 123990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 1745,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/aygo-x",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-yaris",
+      "slug": "yaris",
+      "manufacturerId": "toyota",
+      "name": "יאריס",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/6a265cae-4c90-45e6-b004-c558c4b5543d/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "יאריס"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 140990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 1745,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/yaris",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-hilux",
+      "slug": "hilux",
+      "manufacturerId": "toyota",
+      "name": "היילקס",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/0b9ddb59-cf43-42d4-85ad-5a77f2bdfa4d/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "היילקס"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 309990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 3899,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "mild_hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/hilux",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-corolla-cross",
+      "slug": "corolla-cross",
+      "manufacturerId": "toyota",
+      "name": "קורולה קרוס",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/070fffac-6f73-4fe8-b6b6-41ef4e45738e/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "קורולה קרוס"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 179990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/corolla-cross",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-camry",
+      "slug": "camry",
+      "manufacturerId": "toyota",
+      "name": "קאמרי",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/9fb2008d-32a0-43a1-beff-582d4a178f76/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "קאמרי"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 214990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2786,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/camry",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-corolla-sedan",
+      "slug": "corolla-sedan",
+      "manufacturerId": "toyota",
+      "name": "טויוטה קורולה היברידית",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/6e53eb7a-123f-42ba-a02e-c3e86fe72bb6/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "טויוטה קורולה היברידית"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 159990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2076,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/corolla-sedan",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-proace-city-verso",
+      "slug": "proace-city-verso",
+      "manufacturerId": "toyota",
+      "name": "טויוטה סיטי",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/6b7d15af-4332-40e0-9927-ea16ebf56cf0/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "טויוטה סיטי"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 180990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 2450,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "diesel"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/proace-city-verso",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-land-cruiser",
+      "slug": "land-cruiser",
+      "manufacturerId": "toyota",
+      "name": "לנד קרוזר",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/4185e6e8-e2bf-4866-bc66-09c9082bd76d/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "לנד קרוזר"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 414990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 5499,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "mild_hybrid"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/land-cruiser",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "toyota-proace",
+      "slug": "proace",
+      "manufacturerId": "toyota",
+      "name": "פרואייס",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://images.toyota-europe.com/il/configurationtype/visual-for-model-selector/product-token/3ae95feb-9ed9-4e43-916d-dad61d19373a/fallback/true/width/420/height/280/scale-mode/3/padding/0,0,-50,30/image-quality/75/exterior-4.png",
+          "alt": {
+            "en": "פרואייס"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.toyota.co.il/new-cars"
+        }
+      ],
+      "versions": [],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 278990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T07:58:43.444Z",
+        "validUntil": null,
+        "additionalCosts": [
+          {
+            "kind": "licensing_fee",
+            "label": {
+              "en": "Licensing fee (incl. VAT)",
+              "he": "אגרת רישוי (כולל מע\"מ)"
+            },
+            "amount": {
+              "amount": 3899,
+              "currency": "ILS"
+            }
+          }
+        ],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.toyota.co.il/new-cars",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "diesel"
+      ],
+      "officialUrl": "https://www.toyota.co.il/new-cars/proace",
+      "firstSeenAt": "2026-12-31T07:58:43.444Z",
+      "updatedAt": "2026-12-31T07:58:43.444Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.toyota.co.il/new-cars",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T07:58:43.444Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    }
+  ],
+  "priceHistory": [
+    {
+      "modelId": "toyota-yaris-cross",
+      "versionId": null,
+      "price": {
+        "amount": 159990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-rav4",
+      "versionId": null,
+      "price": {
+        "amount": 219990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-toyota-c-hr-plus",
+      "versionId": null,
+      "price": {
+        "amount": 179990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-proace-verso",
+      "versionId": null,
+      "price": {
+        "amount": 284990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-aygo-x",
+      "versionId": null,
+      "price": {
+        "amount": 123990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-yaris",
+      "versionId": null,
+      "price": {
+        "amount": 140990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-hilux",
+      "versionId": null,
+      "price": {
+        "amount": 309990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-corolla-cross",
+      "versionId": null,
+      "price": {
+        "amount": 179990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-camry",
+      "versionId": null,
+      "price": {
+        "amount": 214990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-corolla-sedan",
+      "versionId": null,
+      "price": {
+        "amount": 159990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-proace-city-verso",
+      "versionId": null,
+      "price": {
+        "amount": 180990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-land-cruiser",
+      "versionId": null,
+      "price": {
+        "amount": 414990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "toyota-proace",
+      "versionId": null,
+      "price": {
+        "amount": 278990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T07:58:43.444Z",
+      "recordedAt": "2026-12-31T07:58:43.444Z",
+      "origin": "automatic"
+    }
+  ],
+  "status": {
+    "manufacturerId": "toyota",
+    "adapterId": "toyota-il",
+    "state": "healthy",
+    "lastAttemptAt": "2026-12-31T07:58:43.444Z",
+    "lastSuccessAt": "2026-12-31T07:58:43.444Z",
+    "nextScheduledAt": "2027-01-01T07:58:43.444Z",
+    "modelsFound": 13,
+    "openIssueCount": 0,
+    "requiresManualIntervention": false
+  },
+  "lastRun": {
+    "id": "toyota-il-20261231T075836939Z",
+    "manufacturerId": "toyota",
+    "adapterId": "toyota-il",
+    "startedAt": "2026-12-31T07:58:36.939Z",
+    "finishedAt": "2026-12-31T07:58:43.444Z",
+    "status": "success",
+    "modelsExtracted": 13,
+    "versionsExtracted": 0,
+    "changes": {
+      "newModels": 13,
+      "removedModels": 0,
+      "priceChanges": 0,
+      "specificationChanges": 0
+    },
+    "issues": [],
+    "published": true
+  }
+}

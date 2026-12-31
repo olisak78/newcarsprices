@@ -38,7 +38,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
       t,
       plural,
       format: {
-        money: (m) => fmt.formatMoney(m, locale),
+        money: (m, signed) => fmt.formatMoney(m, locale, signed),
         number: (v, digits) => fmt.formatNumber(v, locale, digits),
         percent: (r, signed) => fmt.formatPercent(r, locale, signed),
         range: (r, unit) => fmt.formatRange(r, locale, unit),

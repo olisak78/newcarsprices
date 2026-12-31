@@ -3,7 +3,7 @@ import type { MessageKey, MessageParams, PluralKey } from '../../i18n'
 import type { ISODateString, LocaleCode, Money, NumericRange } from '../../types'
 
 export interface Formatters {
-  money: (money: Money) => string
+  money: (money: Money, signed?: boolean) => string
   number: (value: number, maximumFractionDigits?: number) => string
   percent: (ratio: number, signed?: boolean) => string
   range: (range: NumericRange, unit?: string) => string

@@ -27,7 +27,7 @@ function RecentModelRow({ model }: { model: VehicleModelSummary }) {
         />
         <div className="min-w-0 flex-1">
           <p className="truncate text-sm font-medium text-fg">
-            <span className="text-muted">{manufacturer}</span> {model.name}
+            <span className="text-muted">{manufacturer}</span> <bdi dir="auto">{model.name}</bdi>
           </p>
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             {model.powertrains.map((p) => (

@@ -35,7 +35,10 @@ export function VehicleModelCard({ model }: { model: VehicleModelSummary }) {
       />
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="text-base font-semibold text-fg">{model.name}</h3>
+          <h3 className="text-base font-semibold text-fg">
+            {/* Source names may be Hebrew or English; isolate them so punctuation like "C-HR+" stays put. */}
+            <bdi dir="auto">{model.name}</bdi>
+          </h3>
           <DataOriginBadge origin={model.origin} />
         </div>
 
@@ -55,9 +58,15 @@ export function VehicleModelCard({ model }: { model: VehicleModelSummary }) {
               <p className="text-xl font-semibold tracking-tight text-fg tabular-nums">{format.money(model.startingPrice)}</p>
               {model.startingPriceAdditionalCosts.map((cost) => (
                 <p key={cost.kind} className="text-xs text-muted tabular-nums">
-                  {t('vehicle.additionalCost', { amount: format.money(cost.amount), label: localize(cost.label, locale) })}
+                  {localize(cost.label, locale)}: <bdi>{format.money(cost.amount, true)}</bdi>
                 </p>
               ))}
+              {model.startingPriceTotal && (
+                <p className="mt-1 flex items-baseline justify-between gap-2 border-t border-dashed border-border pt-1.5 text-sm">
+                  <span className="text-muted">{t('vehicle.totalPrice')}</span>
+                  <span className="font-semibold text-fg tabular-nums">{format.money(model.startingPriceTotal)}</span>
+                </p>
+              )}
               {conditions && (
                 <Badge tone="accent" className="mt-2">
                   {conditions}

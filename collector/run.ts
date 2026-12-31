@@ -43,7 +43,7 @@ async function collect(manufacturerId: string): Promise<boolean> {
   try {
     const result = await adapter.collect({ fetchHtml })
     const { models, issues: dedupeIssues } = dedupe(result.models)
-    const issues = [...dedupeIssues, ...validate(models, previous, (id) => modelIdFor(adapter, id))]
+    const issues = [...result.issues, ...dedupeIssues, ...validate(models, previous, (id) => modelIdFor(adapter, id))]
     const snapshot = buildSnapshot({
       adapter,
       sourceUrl: result.sourceUrl,

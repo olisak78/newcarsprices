@@ -10,10 +10,10 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # type-check + production build
 npm run lint
-npm run collect:mazda   # refresh real Mazda data from mazda.co.il
+npm run collect:all     # refresh real data (Mazda, Toyota) from the official sites
 ```
 
-Real data is being rolled out one manufacturer at a time. **Mazda** shows real data collected from mazda.co.il.
+Real data is being rolled out one manufacturer at a time. **Mazda** and **Toyota** show real data collected from their official Israeli sites.
 All other manufacturers show **illustrative mock data**, which is not verified real-world information. Every
 manufacturer and model is labelled with where its data comes from. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the architecture, the data model, the expected backend API,
 and how to switch to a real backend (`VITE_DATA_SOURCE=api`).

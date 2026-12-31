@@ -170,6 +170,7 @@ export function defineModel(manufacturer: Manufacturer, input: MockModelInput): 
       images: [],
       versions,
       listedStartingPrice: null,
+      listedPowertrains: [],
       officialUrl: null,
       firstSeenAt: input.firstSeenAt,
       updatedAt: input.updatedAt,

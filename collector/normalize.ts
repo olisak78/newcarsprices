@@ -1,6 +1,9 @@
-/** Extracts a shekel amount from text such as "החל מ-₪179,900" or "₪2,450 כולל מע"מ". */
-export function parseIlsAmount(text: string | null): number | null {
-  if (!text) return null
+import { stripBidiControls } from './xpath'
+
+/** Extracts a shekel amount from text such as "החל מ-₪179,900", "₪2,450 כולל מע"מ" or "159,990 ₪". */
+export function parseIlsAmount(raw: string | null): number | null {
+  if (!raw) return null
+  const text = stripBidiControls(raw)
   const match = /₪\s*([\d,]+(?:\.\d+)?)/.exec(text) ?? /([\d,]+(?:\.\d+)?)\s*(?:₪|ש"ח|ש״ח)/.exec(text)
   if (!match) return null
   const amount = Number(match[1].replace(/,/g, ''))

@@ -68,6 +68,8 @@ export interface VehicleModel {
    * have not been collected yet; trim prices take precedence when present.
    */
   listedStartingPrice: VehiclePrice | null
+  /** Powertrains shown on a listing page; trim powertrains take precedence when trims are collected. */
+  listedPowertrains: Powertrain[]
   /** Official model page, when known. */
   officialUrl: string | null
   /** When the system first detected the model on the Israeli market. */
@@ -101,6 +103,8 @@ export interface VehicleModelSummary {
   /** Published extras for the starting price, e.g. licensing fee. */
   startingPriceAdditionalCosts: AdditionalCost[]
   startingPriceConditions: LocalizedText | null
+  /** Starting price plus its published additional costs; null when there are none. */
+  startingPriceTotal: Money | null
   officialUrl: string | null
   versionCount: number
   image: VehicleImage | null

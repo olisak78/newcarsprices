@@ -51,8 +51,8 @@ function buildPrice(model: ExtractedListingModel, previous: VehicleModel | undef
 
 /** Compares content only, ignoring extraction timestamps. */
 function contentKey(model: VehicleModel) {
-  const { name, images, officialUrl, listedStartingPrice: p, status } = model
-  return JSON.stringify({ name, images, officialUrl, status, price: p && { a: p.listPrice.amount, c: p.additionalCosts, k: p.conditions } })
+  const { name, images, officialUrl, listedStartingPrice: p, listedPowertrains, status } = model
+  return JSON.stringify({ name, images, officialUrl, status, listedPowertrains, price: p && { a: p.listPrice.amount, c: p.additionalCosts, k: p.conditions } })
 }
 
 interface RunInput {
@@ -140,7 +140,7 @@ export function buildSnapshot(input: RunInput): CollectedManufacturerSnapshot {
 
     const model: VehicleModel = {
       id,
-      slug: slugify(name),
+      slug: e.slug ?? (slugify(name) || slugify(e.externalId) || id),
       manufacturerId: adapter.manufacturerId,
       name,
       // Not published on the listing page; left unknown rather than guessed.
@@ -151,6 +151,7 @@ export function buildSnapshot(input: RunInput): CollectedManufacturerSnapshot {
       images: e.imageUrl ? [{ url: e.imageUrl, alt: { en: name }, kind: 'exterior', sourceUrl }] : [],
       versions: before?.versions ?? [],
       listedStartingPrice,
+      listedPowertrains: e.listedPowertrains,
       officialUrl: e.officialUrl,
       firstSeenAt: before?.firstSeenAt ?? finishedAt,
       updatedAt: finishedAt,

@@ -92,7 +92,7 @@ export const en = {
   'manufacturer.backToDashboard': 'Back to dashboard',
 
   'vehicle.startingFrom': 'Starting from',
-  'vehicle.additionalCost': '{label}: +{amount}',
+  'vehicle.totalPrice': 'Total price',
   'vehicle.officialPage': 'Official page',
   'vehicle.specsNotCollected': 'Specifications not collected yet',
   'vehicle.seats': '{count} seats',

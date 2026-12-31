@@ -25,10 +25,18 @@ export function toVehicleModelSummary(model: VehicleModel, manufacturer: Manufac
     modelYear: model.modelYear,
     category: model.category,
     status: model.status,
-    powertrains: uniqueValues(model.versions.map((v) => v.powertrain)),
+    powertrains: model.versions.length
+      ? uniqueValues(model.versions.map((v) => v.powertrain))
+      : model.listedPowertrains,
     startingPrice: startingPrice?.listPrice ?? null,
     startingPriceAdditionalCosts: startingPrice?.additionalCosts ?? [],
     startingPriceConditions: startingPrice?.conditions ?? null,
+    startingPriceTotal: startingPrice?.additionalCosts.length
+      ? {
+          amount: startingPrice.listPrice.amount + startingPrice.additionalCosts.reduce((sum, c) => sum + c.amount.amount, 0),
+          currency: startingPrice.listPrice.currency,
+        }
+      : null,
     officialUrl: model.officialUrl,
     versionCount: model.versions.length,
     image: model.images[0] ?? null,

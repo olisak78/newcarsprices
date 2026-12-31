@@ -2,8 +2,9 @@
 
 Frontend for an Israeli new-car market intelligence platform. The backend does not exist yet.
 The frontend runs on **bundled local data** behind a service layer designed to be swapped for a real API.
-That local data is real collected data for manufacturers that have been rolled out (currently **Mazda**)
+That local data is real collected data for manufacturers that have been rolled out
 and mock data for everyone else.
+Real data is currently live for **Mazda** and **Toyota**.
 
 ## Layers
 
@@ -58,8 +59,9 @@ Rules:
 - **Listing prices.** When a source only publishes a model-level "starting from" price (as Mazda's listing page does),
   it is stored in `VehicleModel.listedStartingPrice`, with no invented trims. Trim prices take precedence once collected.
   Published extras (licensing fee) are `additionalCosts`, and promo text ("online discount") is `conditions`.
-- **Unknown stays unknown.** `category` is nullable, and a model with no collected trims has no powertrain, so it is
-  not counted in the powertrain breakdown until that data is collected.
+- **Unknown stays unknown.** `category` is nullable. Powertrains come from trims or, when a listing shows them
+  (Toyota), from `listedPowertrains`. A model with neither (Mazda) is not counted in the powertrain breakdown.
+- **Totals.** `VehicleModelSummary.startingPriceTotal` is the starting price plus published additional costs.
 - **Price history.** `PriceHistoryEntry` is append-only per version, or per model for listing prices.
   `PriceChange` is derived from consecutive entries.
 - **Equipment codes.** `EquipmentItem.code` is a normalized cross-manufacturer key (e.g. `aeb`, `adaptive_cruise`)
@@ -91,18 +93,30 @@ disable a model) will be specified in Phase 4. `httpClient` already exposes `pos
 
 ```bash
 npm run collect:mazda          # or: npm run collect -- mazda
+npm run collect:toyota
+npm run collect:all            # every registered adapter
 ```
+
+| Adapter | Source | Collected fields |
+|---|---|---|
+| `mazda-il` | https://mazda.co.il/models (server-rendered HTML) | name, image, starting price, licensing fee, promo text, model page |
+| `toyota-il` | https://www.toyota.co.il/new-cars → the page's own model-filter request to `dxp-webcarconfig.toyota-europe.com` (client-rendered fragment) | name, image, starting price, licensing fee, published total (cross-checked), powertrain badge, model page |
 
 Pipeline for one run:
 
 1. **Fetch.** `collector/http.ts` checks robots.txt, identifies itself honestly, throttles requests (≥2 s per host),
    applies a timeout and retries only on 5xx/429.
 2. **Extract.** The manufacturer adapter (`collector/adapters/<id>.ts`) parses HTML with jsdom and XPath.
-   Mazda reads https://mazda.co.il/models. Its selectors are generalized from the reference XPaths: price and fee are
-   matched by their Hebrew labels, not by position. Cards rendered twice are deduplicated by Mazda's model id.
+   Selectors are generalized from the reference XPaths so they work per card, and price lines are matched by their
+   Hebrew labels, not by position. Invisible bidi marks (U+200F) are stripped before parsing numbers.
+   - Mazda: cards are rendered twice, so they are deduplicated by Mazda's model id.
+   - Toyota: the listing is injected client-side. The adapter reads the injection request (URL, method) from the
+     page's `<toyota-inject-nc data-component="modelfilter">` element, follows it only to Toyota-owned hosts, and
+     parses the returned fragment. robots.txt is checked on each host.
 3. **Validate.** `collector/validate.ts` checks for no cards or a large drop in model count (structure changed),
-   missing names, missing prices, prices outside ₪40k–₪3M, more than a 35% price change between runs, and
-   conflicting duplicates.
+   missing names, missing prices, prices outside ₪40k–₪3M, more than a 35% price change between runs,
+   conflicting duplicates, a published total that doesn't equal price + fee, and unrecognized powertrain labels
+   (warning).
 4. **Publish or hold.** If there are no critical issues, the snapshot is updated: new, removed (marked
    `discontinued`) and changed models are detected, and price history is appended. If there are critical
    issues, the previous published data is kept and only the run log and status are updated
@@ -133,6 +147,7 @@ No frontend change is needed.
 - [x] Phase 1: architecture, routing, layout, theming, i18n/RTL, types, mock data, service layer
 - [x] Dashboard
 - [x] Real data: Mazda listing (name, image, starting price, licensing fee, promo conditions)
+- [x] Real data: Toyota listing (name, image, starting price, licensing fee, total, powertrain)
 - [x] Manufacturer details page
 - [ ] Phase 2: manufacturers list and details, vehicles list and details, search, sort and filter
 - [ ] Phase 3: comparison

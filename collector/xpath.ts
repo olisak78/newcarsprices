@@ -10,7 +10,10 @@ export interface HtmlDocument {
   attr(expression: string, attribute: string, context?: Node): string | null
 }
 
-const normalizeSpace = (value: string) => value.replace(/\s+/g, ' ').trim()
+/** Removes invisible bidi control characters (e.g. U+200F) that RTL sites put around numbers and symbols. */
+export const stripBidiControls = (value: string) => value.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '')
+
+const normalizeSpace = (value: string) => stripBidiControls(value).replace(/\s+/g, ' ').trim()
 
 /** Parses HTML without executing scripts and exposes XPath helpers. */
 export function parseHtml(html: string, url: string): HtmlDocument {

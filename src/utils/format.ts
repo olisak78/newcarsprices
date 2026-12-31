@@ -17,8 +17,14 @@ function dateFormat(locale: LocaleCode, options: Intl.DateTimeFormatOptions): In
   return cache.get(key) as Intl.DateTimeFormat
 }
 
-export const formatMoney = (money: Money, locale: LocaleCode) =>
-  numberFormat(locale, { style: 'currency', currency: money.currency, maximumFractionDigits: 0 }).format(money.amount)
+/** `signed` prefixes +/− in a locale-correct, bidi-safe way (e.g. for surcharges). */
+export const formatMoney = (money: Money, locale: LocaleCode, signed = false) =>
+  numberFormat(locale, {
+    style: 'currency',
+    currency: money.currency,
+    maximumFractionDigits: 0,
+    signDisplay: signed ? 'exceptZero' : 'auto',
+  }).format(money.amount)
 
 export const formatNumber = (value: number, locale: LocaleCode, maximumFractionDigits = 1) =>
   numberFormat(locale, { maximumFractionDigits }).format(value)

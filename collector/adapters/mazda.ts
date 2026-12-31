@@ -60,14 +60,18 @@ export const mazdaAdapter: ManufacturerAdapter = {
       models.push({
         // Fall back to the name so a card without a link still surfaces in validation.
         externalId: externalIdFrom(href) ?? `name:${name ?? 'unknown'}`,
+        slug: null,
         name,
         officialUrl,
         imageUrl: resolveImageUrl(page.attr(MAZDA_XPATH.image, 'src', card), LISTING_URL),
         startingPrice: parseIlsAmount(page.text(MAZDA_XPATH.price, card)),
         licensingFee: parseIlsAmount(page.text(MAZDA_XPATH.licensingFee, card)),
+        // The Mazda listing publishes neither a total nor a powertrain.
+        publishedTotalPrice: null,
+        listedPowertrains: [],
         priceConditions: toConditions(page.text(MAZDA_XPATH.conditions, card)),
       })
     }
-    return { sourceUrl: LISTING_URL, models }
+    return { sourceUrl: LISTING_URL, models, issues: [] }
   },
 }

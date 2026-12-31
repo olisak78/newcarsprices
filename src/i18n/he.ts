@@ -94,7 +94,7 @@ export const he: Record<MessageKey, string> = {
   'manufacturer.backToDashboard': 'חזרה ללוח הבקרה',
 
   'vehicle.startingFrom': 'החל מ-',
-  'vehicle.additionalCost': '{label}: +{amount}',
+  'vehicle.totalPrice': 'מחיר כולל',
   'vehicle.officialPage': 'עמוד הדגם הרשמי',
   'vehicle.specsNotCollected': 'המפרט טרם נאסף',
   'vehicle.seats': '{count} מושבים',

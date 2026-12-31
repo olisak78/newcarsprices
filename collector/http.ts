@@ -31,13 +31,21 @@ async function throttle(host: string) {
   lastRequestAt.set(host, Date.now())
 }
 
-async function rawGet(url: URL): Promise<Response> {
+interface RequestOptions {
+  method?: 'GET' | 'POST'
+  body?: string
+  accept?: string
+}
+
+async function rawRequest(url: URL, { method = 'GET', body, accept = 'text/html,application/xhtml+xml,text/plain;q=0.9' }: RequestOptions = {}): Promise<Response> {
   let lastError: unknown
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     await throttle(url.host)
     try {
       const response = await fetch(url, {
-        headers: { 'User-Agent': USER_AGENT, Accept: 'text/html,application/xhtml+xml,text/plain;q=0.9' },
+        method,
+        body: method === 'POST' ? (body ?? '') : undefined,
+        headers: { 'User-Agent': USER_AGENT, Accept: accept },
         signal: AbortSignal.timeout(TIMEOUT_MS),
         redirect: 'follow',
       })
@@ -56,21 +64,25 @@ async function rawGet(url: URL): Promise<Response> {
 async function robotsFor(url: URL): Promise<string> {
   const cached = robotsCache.get(url.origin)
   if (cached !== undefined) return cached
-  const response = await rawGet(new URL('/robots.txt', url.origin))
+  const response = await rawRequest(new URL('/robots.txt', url.origin), { accept: 'text/plain' })
   // A missing robots.txt (4xx) means no restrictions; anything else unexpected is treated as unrestricted text.
   const text = response.ok ? await response.text() : ''
   robotsCache.set(url.origin, text)
   return text
 }
 
-/** Fetches an HTML page after checking robots.txt, with throttling, timeout and retries. */
-export async function fetchHtml(urlString: string): Promise<string> {
+/**
+ * Fetches an HTML document or fragment after checking the target host's robots.txt, with throttling,
+ * timeout and retries. POST is only for public endpoints a page itself calls to render its content.
+ */
+export async function fetchHtml(urlString: string, options: Pick<RequestOptions, 'method' | 'body'> = {}): Promise<string> {
   const url = new URL(urlString)
+  if (url.protocol !== 'https:') throw new CollectorHttpError('unexpected_content', `Refusing non-HTTPS URL ${url}`)
   const robots = await robotsFor(url)
   if (!isAllowedByRobots(robots, USER_AGENT_TOKEN, url.pathname + url.search)) {
     throw new CollectorHttpError('robots_disallowed', `robots.txt disallows ${url.pathname}`)
   }
-  const response = await rawGet(url)
+  const response = await rawRequest(url, options)
   if (!response.ok) throw new CollectorHttpError('http_status', `HTTP ${response.status} from ${url}`, response.status)
   const type = response.headers.get('content-type') ?? ''
   if (!type.includes('html')) throw new CollectorHttpError('unexpected_content', `Expected HTML, got "${type}"`)
