@@ -1,4 +1,4 @@
-import type { Manufacturer, VehicleModel, VehicleModelSummary, VehiclePrice } from '../types'
+import type { Manufacturer, Money, Powertrain, VehicleModel, VehicleModelSummary, VehiclePrice, VehicleTrimSummary } from '../types'
 import { rangeOf, uniqueValues } from './range'
 
 /** Cheapest available trim price; falls back to the advertised listing price when no trims are known. */
@@ -6,6 +6,22 @@ export function getStartingPrice(model: Pick<VehicleModel, 'versions' | 'listedS
   const trimPrices = model.versions.filter((v) => v.isAvailable).flatMap((v) => (v.price ? [v.price] : []))
   if (trimPrices.length === 0) return model.listedStartingPrice
   return trimPrices.reduce((min, p) => (p.listPrice.amount < min.listPrice.amount ? p : min))
+}
+
+/** List price plus published additional costs; null when there are none. */
+export function totalWithAdditionalCosts(price: VehiclePrice | null): Money | null {
+  if (!price?.additionalCosts.length) return null
+  return {
+    amount: price.listPrice.amount + price.additionalCosts.reduce((sum, c) => sum + c.amount.amount, 0),
+    currency: price.listPrice.currency,
+  }
+}
+
+function trimSummaries(model: VehicleModel): VehicleTrimSummary[] {
+  return model.versions
+    .filter((v) => v.isAvailable)
+    .map((v) => ({ id: v.id, name: v.name, price: v.price?.listPrice ?? null, total: totalWithAdditionalCosts(v.price) }))
+    .sort((a, b) => (a.price?.amount ?? Infinity) - (b.price?.amount ?? Infinity))
 }
 
 const firstKnown = <T>(values: ReadonlyArray<T | null | undefined>): T | null =>
@@ -25,20 +41,17 @@ export function toVehicleModelSummary(model: VehicleModel, manufacturer: Manufac
     modelYear: model.modelYear,
     category: model.category,
     status: model.status,
-    powertrains: model.versions.length
-      ? uniqueValues(model.versions.map((v) => v.powertrain))
-      : model.listedPowertrains,
+    powertrains: (() => {
+      const fromTrims = uniqueValues(model.versions.flatMap((v): Powertrain[] => (v.powertrain ? [v.powertrain] : [])))
+      return fromTrims.length ? fromTrims : model.listedPowertrains
+    })(),
     startingPrice: startingPrice?.listPrice ?? null,
     startingPriceAdditionalCosts: startingPrice?.additionalCosts ?? [],
     startingPriceConditions: startingPrice?.conditions ?? null,
-    startingPriceTotal: startingPrice?.additionalCosts.length
-      ? {
-          amount: startingPrice.listPrice.amount + startingPrice.additionalCosts.reduce((sum, c) => sum + c.amount.amount, 0),
-          currency: startingPrice.listPrice.currency,
-        }
-      : null,
+    startingPriceTotal: totalWithAdditionalCosts(startingPrice),
     officialUrl: model.officialUrl,
-    versionCount: model.versions.length,
+    versionCount: model.versions.filter((v) => v.isAvailable).length,
+    trims: trimSummaries(model),
     image: model.images[0] ?? null,
     keySpecs: {
       powerHp: rangeOf(specs.map((s) => s.engine.powerHp)),

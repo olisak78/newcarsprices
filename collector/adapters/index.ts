@@ -1,3 +1,4 @@
+import { hyundaiAdapter } from './hyundai'
 import { mazdaAdapter } from './mazda'
 import { toyotaAdapter } from './toyota'
 import type { ManufacturerAdapter } from './types'
@@ -6,4 +7,5 @@ import type { ManufacturerAdapter } from './types'
 export const adapters: Record<string, ManufacturerAdapter> = {
   mazda: mazdaAdapter,
   toyota: toyotaAdapter,
+  hyundai: hyundaiAdapter,
 }

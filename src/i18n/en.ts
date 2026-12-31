@@ -93,6 +93,11 @@ export const en = {
 
   'vehicle.startingFrom': 'Starting from',
   'vehicle.totalPrice': 'Total price',
+  'vehicle.trims.one': '{count} trim level',
+  'vehicle.trims.other': '{count} trim levels',
+  'vehicle.trimName': 'Trim',
+  'vehicle.trimPrice': 'Price',
+  'vehicle.trimTotal': 'Incl. fees',
   'vehicle.officialPage': 'Official page',
   'vehicle.specsNotCollected': 'Specifications not collected yet',
   'vehicle.seats': '{count} seats',

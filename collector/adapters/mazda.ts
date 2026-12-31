@@ -69,6 +69,7 @@ export const mazdaAdapter: ManufacturerAdapter = {
         // The Mazda listing publishes neither a total nor a powertrain.
         publishedTotalPrice: null,
         listedPowertrains: [],
+        trims: [],
         priceConditions: toConditions(page.text(MAZDA_XPATH.conditions, card)),
       })
     }

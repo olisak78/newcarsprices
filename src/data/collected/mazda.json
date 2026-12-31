@@ -4,7 +4,7 @@
   "adapterId": "mazda-il",
   "sourceUrl": "https://mazda.co.il/models",
   "baselineCollectedAt": "2026-12-30T14:36:07.478Z",
-  "publishedAt": "2026-12-31T07:59:00.370Z",
+  "publishedAt": "2026-12-31T13:16:17.780Z",
   "models": [
     {
       "id": "mazda-1004",
@@ -55,7 +55,7 @@
           "sourceId": null,
           "sourceUrl": "https://mazda.co.il/models",
           "extractionStatus": "success",
-          "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+          "lastExtractedAt": "2026-12-31T13:16:17.780Z",
           "lastVerifiedAt": null,
           "verifiedBy": null
         }
@@ -69,7 +69,7 @@
         "sourceId": null,
         "sourceUrl": "https://mazda.co.il/models",
         "extractionStatus": "success",
-        "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+        "lastExtractedAt": "2026-12-31T13:16:17.780Z",
         "lastVerifiedAt": null,
         "verifiedBy": null
       }
@@ -123,7 +123,7 @@
           "sourceId": null,
           "sourceUrl": "https://mazda.co.il/models",
           "extractionStatus": "success",
-          "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+          "lastExtractedAt": "2026-12-31T13:16:17.780Z",
           "lastVerifiedAt": null,
           "verifiedBy": null
         }
@@ -137,7 +137,7 @@
         "sourceId": null,
         "sourceUrl": "https://mazda.co.il/models",
         "extractionStatus": "success",
-        "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+        "lastExtractedAt": "2026-12-31T13:16:17.780Z",
         "lastVerifiedAt": null,
         "verifiedBy": null
       }
@@ -191,7 +191,7 @@
           "sourceId": null,
           "sourceUrl": "https://mazda.co.il/models",
           "extractionStatus": "success",
-          "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+          "lastExtractedAt": "2026-12-31T13:16:17.780Z",
           "lastVerifiedAt": null,
           "verifiedBy": null
         }
@@ -205,7 +205,7 @@
         "sourceId": null,
         "sourceUrl": "https://mazda.co.il/models",
         "extractionStatus": "success",
-        "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+        "lastExtractedAt": "2026-12-31T13:16:17.780Z",
         "lastVerifiedAt": null,
         "verifiedBy": null
       }
@@ -259,7 +259,7 @@
           "sourceId": null,
           "sourceUrl": "https://mazda.co.il/models",
           "extractionStatus": "success",
-          "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+          "lastExtractedAt": "2026-12-31T13:16:17.780Z",
           "lastVerifiedAt": null,
           "verifiedBy": null
         }
@@ -273,7 +273,7 @@
         "sourceId": null,
         "sourceUrl": "https://mazda.co.il/models",
         "extractionStatus": "success",
-        "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+        "lastExtractedAt": "2026-12-31T13:16:17.780Z",
         "lastVerifiedAt": null,
         "verifiedBy": null
       }
@@ -327,7 +327,7 @@
           "sourceId": null,
           "sourceUrl": "https://mazda.co.il/models",
           "extractionStatus": "success",
-          "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+          "lastExtractedAt": "2026-12-31T13:16:17.780Z",
           "lastVerifiedAt": null,
           "verifiedBy": null
         }
@@ -341,7 +341,7 @@
         "sourceId": null,
         "sourceUrl": "https://mazda.co.il/models",
         "extractionStatus": "success",
-        "lastExtractedAt": "2026-12-31T07:59:00.370Z",
+        "lastExtractedAt": "2026-12-31T13:16:17.780Z",
         "lastVerifiedAt": null,
         "verifiedBy": null
       }
@@ -408,19 +408,19 @@
     "manufacturerId": "mazda",
     "adapterId": "mazda-il",
     "state": "healthy",
-    "lastAttemptAt": "2026-12-31T07:59:00.370Z",
-    "lastSuccessAt": "2026-12-31T07:59:00.370Z",
-    "nextScheduledAt": "2027-01-01T07:59:00.370Z",
+    "lastAttemptAt": "2026-12-31T13:16:17.780Z",
+    "lastSuccessAt": "2026-12-31T13:16:17.780Z",
+    "nextScheduledAt": "2027-01-01T13:16:17.780Z",
     "modelsFound": 5,
     "openIssueCount": 0,
     "requiresManualIntervention": false
   },
   "lastRun": {
-    "id": "mazda-il-20261231T075858004Z",
+    "id": "mazda-il-20261231T131615415Z",
     "manufacturerId": "mazda",
     "adapterId": "mazda-il",
-    "startedAt": "2026-12-31T07:58:58.004Z",
-    "finishedAt": "2026-12-31T07:59:00.370Z",
+    "startedAt": "2026-12-31T13:16:15.415Z",
+    "finishedAt": "2026-12-31T13:16:17.780Z",
     "status": "success",
     "modelsExtracted": 5,
     "versionsExtracted": 0,

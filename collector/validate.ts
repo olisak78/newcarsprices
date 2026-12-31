@@ -1,10 +1,8 @@
 import type { CollectedManufacturerSnapshot, ValidationIssue } from '../src/types'
 import type { ExtractedListingModel } from './adapters/types'
+import { versionIdsFor } from './ids'
+import { checkPrice } from './priceChecks'
 
-/** Plausible range for a new passenger car list price in Israel, in ILS. */
-const PRICE_RANGE = { min: 40_000, max: 3_000_000 }
-/** A price moving more than this between runs is held for manual review. */
-const MAX_PRICE_CHANGE_RATIO = 0.35
 /** Losing more than this share of models in one run suggests a structure change, not real removals. */
 const MAX_MODEL_DROP_RATIO = 0.5
 
@@ -31,6 +29,53 @@ export function dedupe(models: ExtractedListingModel[]): DedupeResult {
     }
   }
   return { models: [...byId.values()], issues }
+}
+
+function validateTrims(model: ExtractedListingModel, modelId: string, previous: CollectedManufacturerSnapshot | null): ValidationIssue[] {
+  const issues: ValidationIssue[] = []
+  const previousVersions = new Map(previous?.models.find((m) => m.id === modelId)?.versions.map((v) => [v.id, v]))
+  const ids = versionIdsFor(modelId, model.trims)
+  const knownPrices: number[] = []
+
+  model.trims.forEach((trim, i) => {
+    const versionId = ids[i]
+    const label = `"${model.name} ${trim.name ?? '(unnamed trim)'}"`
+    if (!trim.name) {
+      issues.push({ code: 'missing_model_name', severity: 'warning', message: `A trim of "${model.name}" has no name.`, modelId, versionId })
+    }
+    if (trim.price === null) {
+      issues.push({ code: 'missing_price', severity: 'warning', message: `No price found for ${label}.`, modelId, versionId, field: 'price' })
+      return
+    }
+    knownPrices.push(trim.price)
+    issues.push(
+      ...checkPrice({
+        label,
+        price: trim.price,
+        previousPrice: previousVersions.get(versionId)?.price?.listPrice.amount,
+        licensingFee: trim.licensingFee,
+        publishedTotal: trim.publishedTotalPrice,
+        modelId,
+        versionId,
+      }),
+    )
+    if (trim.licensingFee === null) {
+      issues.push({ code: 'missing_specification', severity: 'info', message: `No licensing fee found for ${label}.`, modelId, versionId, field: 'licensingFee' })
+    }
+  })
+
+  // The advertised "starting from" should be the cheapest trim; a mismatch means one of them was misread.
+  const cheapest = knownPrices.length ? Math.min(...knownPrices) : null
+  if (model.startingPrice !== null && cheapest !== null && model.startingPrice !== cheapest) {
+    issues.push({
+      code: 'suspicious_price',
+      severity: 'warning',
+      message: `"${model.name}" is advertised from ₪${model.startingPrice} but its cheapest trim is ₪${cheapest}.`,
+      modelId,
+      field: 'startingPrice',
+    })
+  }
+  return issues
 }
 
 export function validate(
@@ -62,43 +107,30 @@ export function validate(
     if (model.externalId.startsWith('name:')) {
       issues.push({ code: 'structure_changed', severity: 'warning', message: `No model link found for "${model.name}".`, modelId })
     }
-    if (model.startingPrice === null) {
-      issues.push({ code: 'missing_price', severity: 'warning', message: `No price found for "${model.name}".`, modelId, field: 'startingPrice' })
-      continue
-    }
-    if (model.startingPrice < PRICE_RANGE.min || model.startingPrice > PRICE_RANGE.max) {
-      issues.push({
-        code: 'suspicious_price',
-        severity: 'critical',
-        message: `Price ₪${model.startingPrice} for "${model.name}" is outside the plausible range.`,
-        modelId,
-        field: 'startingPrice',
-      })
-    }
-    const previousPrice = previous?.models.find((m) => m.id === modelId)?.listedStartingPrice?.listPrice.amount
-    if (previousPrice && Math.abs(model.startingPrice - previousPrice) / previousPrice > MAX_PRICE_CHANGE_RATIO) {
-      issues.push({
-        code: 'suspicious_price',
-        severity: 'critical',
-        message: `Price for "${model.name}" changed from ₪${previousPrice} to ₪${model.startingPrice}; held for manual review.`,
-        modelId,
-        field: 'startingPrice',
-      })
-    }
-    if (model.publishedTotalPrice !== null && model.licensingFee !== null && model.publishedTotalPrice !== model.startingPrice + model.licensingFee) {
-      issues.push({
-        code: 'suspicious_price',
-        severity: 'critical',
-        message: `Published total ₪${model.publishedTotalPrice} for "${model.name}" ≠ price ₪${model.startingPrice} + fee ₪${model.licensingFee}; parsing may be wrong.`,
-        modelId,
-        field: 'startingPrice',
-      })
-    }
-    if (model.licensingFee === null) {
-      issues.push({ code: 'missing_specification', severity: 'info', message: `No licensing fee found for "${model.name}".`, modelId, field: 'licensingFee' })
-    }
     if (!model.imageUrl) {
       issues.push({ code: 'missing_specification', severity: 'info', message: `No image found for "${model.name}".`, modelId, field: 'image' })
+    }
+    issues.push(...validateTrims(model, modelId, previous))
+
+    if (model.startingPrice === null) {
+      // A model whose trims are all priced is still fine without a headline price.
+      if (!model.trims.some((t) => t.price !== null)) {
+        issues.push({ code: 'missing_price', severity: 'warning', message: `No price found for "${model.name}".`, modelId, field: 'startingPrice' })
+      }
+      continue
+    }
+    issues.push(
+      ...checkPrice({
+        label: `"${model.name}"`,
+        price: model.startingPrice,
+        previousPrice: previous?.models.find((m) => m.id === modelId)?.listedStartingPrice?.listPrice.amount,
+        licensingFee: model.licensingFee,
+        publishedTotal: model.publishedTotalPrice,
+        modelId,
+      }),
+    )
+    if (model.trims.length === 0 && model.licensingFee === null) {
+      issues.push({ code: 'missing_specification', severity: 'info', message: `No licensing fee found for "${model.name}".`, modelId, field: 'licensingFee' })
     }
   }
   return issues

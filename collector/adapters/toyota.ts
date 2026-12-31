@@ -1,15 +1,18 @@
 import type { Powertrain, ValidationIssue } from '../../src/types'
 import { parseIlsAmount, resolveImageUrl } from '../normalize'
-import { parseHtml } from '../xpath'
+import { parseHtml, type HtmlDocument } from '../xpath'
 import type { ExtractedListingModel, ManufacturerAdapter } from './types'
 
 const LISTING_URL = 'https://www.toyota.co.il/new-cars'
 
 /**
- * The new-cars page renders its model cards client-side: a <toyota-inject-nc data-component="modelfilter">
- * element describes the request (data-injectiondata) the page makes to Toyota Europe's public
- * configurator service, which returns the cards as an HTML fragment. We read that description
- * from the page and make the same request, so an endpoint change on Toyota's side is followed.
+ * The new-cars page is served in one of two forms:
+ *  - server-injected: the model cards are already in the HTML;
+ *  - client-injected: a <toyota-inject-nc data-component="modelfilter"> placeholder describes the request
+ *    (data-injectiondata) the browser makes to Toyota Europe's public configurator service, which returns
+ *    the cards as an HTML fragment.
+ * We use the cards when present, otherwise make the same request the page would, so an endpoint
+ * change on Toyota's side is followed.
  */
 const INJECTION_XPATH = '//toyota-inject-nc[@data-component="modelfilter"]'
 /** Only follow injection requests to Toyota-owned hosts. */
@@ -54,10 +57,9 @@ interface InjectionData {
   requestBody?: string
 }
 
-function readInjection(html: string): InjectionData {
-  const page = parseHtml(html, LISTING_URL)
+function readInjection(page: HtmlDocument): InjectionData {
   const raw = page.attr(INJECTION_XPATH, 'data-injectiondata')
-  if (!raw) throw new Error('Model list injection element not found on the new-cars page; the page structure may have changed.')
+  if (!raw) throw new Error('Neither model cards nor the model list injection element were found on the new-cars page; the page structure may have changed.')
   const data = JSON.parse(raw) as Partial<InjectionData>
   if (typeof data.requestString !== 'string') throw new Error('Model list injection data has no request URL.')
   const host = new URL(data.requestString).host
@@ -74,12 +76,15 @@ export const toyotaAdapter: ManufacturerAdapter = {
   listingUrl: LISTING_URL,
 
   async collect({ fetchHtml }) {
-    const injection = readInjection(await fetchHtml(LISTING_URL))
-    const fragment = await fetchHtml(injection.requestString, {
-      method: injection.requestMethod?.toUpperCase() === 'POST' ? 'POST' : 'GET',
-      body: injection.requestBody ?? '',
-    })
-    const page = parseHtml(fragment, LISTING_URL)
+    let page = parseHtml(await fetchHtml(LISTING_URL), LISTING_URL)
+    if (page.nodes(TOYOTA_XPATH.card).length === 0) {
+      const injection = readInjection(page)
+      const fragment = await fetchHtml(injection.requestString, {
+        method: injection.requestMethod?.toUpperCase() === 'POST' ? 'POST' : 'GET',
+        body: injection.requestBody ?? '',
+      })
+      page = parseHtml(fragment, LISTING_URL)
+    }
     const models: ExtractedListingModel[] = []
     const issues: ValidationIssue[] = []
 
@@ -110,6 +115,7 @@ export const toyotaAdapter: ManufacturerAdapter = {
         publishedTotalPrice: parseIlsAmount(page.text(TOYOTA_XPATH.totalPrice, card)),
         listedPowertrains: powertrains,
         priceConditions: null,
+        trims: [],
       })
     }
     return { sourceUrl: LISTING_URL, models, issues }

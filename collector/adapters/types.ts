@@ -1,5 +1,15 @@
 import type { LocalizedText, Powertrain, ValidationIssue } from '../../src/types'
 
+/** One trim level (רמת גימור) as published, normalized to whole shekels. */
+export interface ExtractedTrim {
+  name: string | null
+  /** Source configuration code, when published; used only as a stable identifier. */
+  code: string | null
+  price: number | null
+  licensingFee: number | null
+  publishedTotalPrice: number | null
+}
+
 /**
  * A model as read from a manufacturer's listing page, already normalized
  * (ILS whole shekels, absolute URLs) but not yet merged with previously collected data.
@@ -19,6 +29,8 @@ export interface ExtractedListingModel {
   /** Powertrains the listing explicitly shows for the model; empty when the source does not say. */
   listedPowertrains: Powertrain[]
   priceConditions: LocalizedText | null
+  /** Trim levels, when the source lists them; empty otherwise. */
+  trims: ExtractedTrim[]
 }
 
 export interface AdapterResult {

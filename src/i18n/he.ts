@@ -95,6 +95,11 @@ export const he: Record<MessageKey, string> = {
 
   'vehicle.startingFrom': 'החל מ-',
   'vehicle.totalPrice': 'מחיר כולל',
+  'vehicle.trims.one': 'רמת גימור אחת',
+  'vehicle.trims.other': '{count} רמות גימור',
+  'vehicle.trimName': 'רמת גימור',
+  'vehicle.trimPrice': 'מחיר',
+  'vehicle.trimTotal': 'כולל אגרה',
   'vehicle.officialPage': 'עמוד הדגם הרשמי',
   'vehicle.specsNotCollected': 'המפרט טרם נאסף',
   'vehicle.seats': '{count} מושבים',

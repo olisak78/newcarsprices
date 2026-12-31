@@ -4,7 +4,7 @@ Frontend for an Israeli new-car market intelligence platform. The backend does n
 The frontend runs on **bundled local data** behind a service layer designed to be swapped for a real API.
 That local data is real collected data for manufacturers that have been rolled out
 and mock data for everyone else.
-Real data is currently live for **Mazda** and **Toyota**.
+Real data is currently live for **Mazda**, **Toyota** and **Hyundai**.
 
 ## Layers
 
@@ -56,6 +56,10 @@ Rules:
 - **Missing data stays missing.** Spec fields are optional or nullable, and the UI shows "Not available" instead of guessing.
 - **Provenance everywhere.** `DataProvenance` records origin (automatic/manual/mock), source URL, extraction status,
   and the last extraction and verification dates.
+- **Trims.** When a source publishes trim levels (Hyundai), each becomes a `VehicleVersion` with its own price,
+  fee and price history. Trim ids are stable (`<model>-<trim slug>`, with the source code appended when names
+  repeat). Trims that disappear are kept with `isAvailable: false`. `VehicleVersion.powertrain` is nullable,
+  because sources rarely state it per trim. Price history is then recorded per trim, not for the headline price.
 - **Listing prices.** When a source only publishes a model-level "starting from" price (as Mazda's listing page does),
   it is stored in `VehicleModel.listedStartingPrice`, with no invented trims. Trim prices take precedence once collected.
   Published extras (licensing fee) are `additionalCosts`, and promo text ("online discount") is `conditions`.
@@ -94,13 +98,15 @@ disable a model) will be specified in Phase 4. `httpClient` already exposes `pos
 ```bash
 npm run collect:mazda          # or: npm run collect -- mazda
 npm run collect:toyota
+npm run collect:hyundai
 npm run collect:all            # every registered adapter
 ```
 
 | Adapter | Source | Collected fields |
 |---|---|---|
 | `mazda-il` | https://mazda.co.il/models (server-rendered HTML) | name, image, starting price, licensing fee, promo text, model page |
-| `toyota-il` | https://www.toyota.co.il/new-cars → the page's own model-filter request to `dxp-webcarconfig.toyota-europe.com` (client-rendered fragment) | name, image, starting price, licensing fee, published total (cross-checked), powertrain badge, model page |
+| `toyota-il` | https://www.toyota.co.il/new-cars. Cards are either in the page (server-injected) or fetched via the page's own model-filter request to `dxp-webcarconfig.toyota-europe.com` (client-injected); both forms are handled | name, image, starting price, licensing fee, published total (cross-checked), powertrain badge, model page |
+| `hyundai-il` | https://www.hyundaimotors.co.il/prices/ (server-rendered) | name, image, starting price, model page, and **trim levels**: name, configuration code, price, licensing fee, published total (cross-checked). Financing and leasing columns are ignored. Powertrain only when the model name states it (Hybrid/PHEV/Electric) |
 
 Pipeline for one run:
 
@@ -110,13 +116,16 @@ Pipeline for one run:
    Selectors are generalized from the reference XPaths so they work per card, and price lines are matched by their
    Hebrew labels, not by position. Invisible bidi marks (U+200F) are stripped before parsing numbers.
    - Mazda: cards are rendered twice, so they are deduplicated by Mazda's model id.
-   - Toyota: the listing is injected client-side. The adapter reads the injection request (URL, method) from the
-     page's `<toyota-inject-nc data-component="modelfilter">` element, follows it only to Toyota-owned hosts, and
-     parses the returned fragment. robots.txt is checked on each host.
+   - Toyota: the page is served in two forms. If the cards are in the HTML, they are used directly. Otherwise the
+     adapter reads the injection request (URL, method) from `<toyota-inject-nc data-component="modelfilter">`,
+     follows it only to Toyota-owned hosts, and parses the returned fragment. robots.txt is checked on each host.
+   - Hyundai: one section per model with a trim table. Columns are located by their header text, not by position.
+     A missing expected column is a critical structure change.
 3. **Validate.** `collector/validate.ts` checks for no cards or a large drop in model count (structure changed),
    missing names, missing prices, prices outside ₪40k–₪3M, more than a 35% price change between runs,
    conflicting duplicates, a published total that doesn't equal price + fee, and unrecognized powertrain labels
-   (warning).
+   (warning). Price checks (`collector/priceChecks.ts`) apply to headline prices and to every trim. For models with
+   trims, a headline "starting from" that differs from the cheapest trim is a warning.
 4. **Publish or hold.** If there are no critical issues, the snapshot is updated: new, removed (marked
    `discontinued`) and changed models are detected, and price history is appended. If there are critical
    issues, the previous published data is kept and only the run log and status are updated
@@ -148,6 +157,8 @@ No frontend change is needed.
 - [x] Dashboard
 - [x] Real data: Mazda listing (name, image, starting price, licensing fee, promo conditions)
 - [x] Real data: Toyota listing (name, image, starting price, licensing fee, total, powertrain)
+- [x] Real data: Hyundai price list with trim levels (price, licensing fee, total per trim)
+- [ ] Load the bundled catalogue lazily (collected snapshots now push the bundle past Vite's 500 kB warning)
 - [x] Manufacturer details page
 - [ ] Phase 2: manufacturers list and details, vehicles list and details, search, sort and filter
 - [ ] Phase 3: comparison

@@ -9,15 +9,18 @@ import type {
   ValidationIssue,
   VehicleModel,
   VehiclePrice,
+  VehicleSpecifications,
+  VehicleVersion,
 } from '../src/types'
-import type { ExtractedListingModel, ManufacturerAdapter } from './adapters/types'
+import type { ExtractedListingModel, ExtractedTrim, ManufacturerAdapter } from './adapters/types'
+import { modelIdFor, versionIdsFor } from './ids'
 import { slugify } from './normalize'
+
+export { modelIdFor } from './ids'
 
 const LICENSING_FEE_LABEL = { en: 'Licensing fee (incl. VAT)', he: 'אגרת רישוי (כולל מע"מ)' }
 const NEXT_RUN_INTERVAL_MS = 24 * 60 * 60 * 1000
 
-export const modelIdFor = (adapter: ManufacturerAdapter, externalId: string) =>
-  `${adapter.manufacturerId}-${externalId.startsWith('name:') ? slugify(externalId.slice(5)) : externalId}`
 
 function provenance(sourceUrl: string, now: ISODateString, status: ExtractionStatus) {
   return {
@@ -31,28 +34,83 @@ function provenance(sourceUrl: string, now: ISODateString, status: ExtractionSta
   }
 }
 
-function buildPrice(model: ExtractedListingModel, previous: VehicleModel | undefined, sourceUrl: string, now: ISODateString): VehiclePrice | null {
-  if (model.startingPrice === null) return null
-  const previousPrice = previous?.listedStartingPrice
-  const unchanged = previousPrice?.listPrice.amount === model.startingPrice
+interface PriceInput {
+  price: number | null
+  licensingFee: number | null
+  conditions: ExtractedListingModel['priceConditions']
+}
+
+function buildPrice(input: PriceInput, previousPrice: VehiclePrice | null | undefined, sourceUrl: string, now: ISODateString): VehiclePrice | null {
+  if (input.price === null) return null
+  const unchanged = previousPrice?.listPrice.amount === input.price
   return {
-    listPrice: { amount: model.startingPrice, currency: 'ILS' },
+    listPrice: { amount: input.price, currency: 'ILS' },
     // Keep the original effective date while the price is unchanged.
     validFrom: unchanged && previousPrice ? previousPrice.validFrom : now,
     validUntil: null,
     additionalCosts:
-      model.licensingFee === null
+      input.licensingFee === null
         ? []
-        : [{ kind: 'licensing_fee', label: LICENSING_FEE_LABEL, amount: { amount: model.licensingFee, currency: 'ILS' } }],
-    conditions: model.priceConditions,
+        : [{ kind: 'licensing_fee', label: LICENSING_FEE_LABEL, amount: { amount: input.licensingFee, currency: 'ILS' } }],
+    conditions: input.conditions,
     provenance: provenance(sourceUrl, now, 'success'),
   }
 }
 
+const priceKey = (p: VehiclePrice | null) => p && { a: p.listPrice.amount, c: p.additionalCosts, k: p.conditions }
+
 /** Compares content only, ignoring extraction timestamps. */
 function contentKey(model: VehicleModel) {
-  const { name, images, officialUrl, listedStartingPrice: p, listedPowertrains, status } = model
-  return JSON.stringify({ name, images, officialUrl, status, listedPowertrains, price: p && { a: p.listPrice.amount, c: p.additionalCosts, k: p.conditions } })
+  const { name, images, officialUrl, listedStartingPrice, listedPowertrains, status, versions } = model
+  return JSON.stringify({
+    name,
+    images,
+    officialUrl,
+    status,
+    listedPowertrains,
+    price: priceKey(listedStartingPrice),
+    versions: versions.map((v) => ({ id: v.id, name: v.name, code: v.code, available: v.isAvailable, price: priceKey(v.price) })),
+  })
+}
+
+/** Listing pages carry no technical data; specifications stay empty until a source provides them. */
+const EMPTY_SPECIFICATIONS: VehicleSpecifications = {
+  capacity: {},
+  engine: {},
+  transmission: {},
+  performance: {},
+  electric: null,
+  dimensions: {},
+  safetyRatings: {},
+  equipment: {},
+}
+
+/** Builds trim versions; trims missing from this run are kept but marked unavailable. */
+function buildVersions(
+  modelId: string,
+  trims: ExtractedTrim[],
+  previous: VehicleVersion[],
+  sourceUrl: string,
+  now: ISODateString,
+): VehicleVersion[] {
+  if (trims.length === 0) return previous
+  const ids = versionIdsFor(modelId, trims)
+  const versions: VehicleVersion[] = trims.map((trim, i) => {
+    const before = previous.find((v) => v.id === ids[i])
+    return {
+      id: ids[i],
+      modelId,
+      name: trim.name ?? before?.name ?? ids[i],
+      code: trim.code,
+      powertrain: before?.powertrain ?? null,
+      price: buildPrice({ price: trim.price, licensingFee: trim.licensingFee, conditions: null }, before?.price, sourceUrl, now),
+      specifications: before?.specifications ?? EMPTY_SPECIFICATIONS,
+      isAvailable: true,
+      provenance: provenance(sourceUrl, now, trim.price === null ? 'partial' : 'success'),
+    }
+  })
+  for (const old of previous) if (!ids.includes(old.id)) versions.push({ ...old, isAvailable: false })
+  return versions
 }
 
 interface RunInput {
@@ -129,14 +187,23 @@ export function buildSnapshot(input: RunInput): CollectedManufacturerSnapshot {
     seen.add(id)
     const before = previousById.get(id)
     const name = e.name ?? before?.name ?? id
-    const listedStartingPrice = buildPrice(e, before, sourceUrl, finishedAt)
+    const listedStartingPrice = buildPrice({ price: e.startingPrice, licensingFee: e.licensingFee, conditions: e.priceConditions }, before?.listedStartingPrice, sourceUrl, finishedAt)
 
     if (!before) changes.newModels++
-    const priceChanged = listedStartingPrice?.listPrice.amount !== before?.listedStartingPrice?.listPrice.amount
-    if (listedStartingPrice && priceChanged) {
-      if (before?.listedStartingPrice) changes.priceChanges++
-      priceHistory.push({ modelId: id, versionId: null, price: listedStartingPrice.listPrice, effectiveFrom: finishedAt, recordedAt: finishedAt, origin: 'automatic' })
+    /** Appends a history point when a price series (model or trim) is new or has changed. */
+    const track = (price: VehiclePrice | null, previousPrice: VehiclePrice | null | undefined, versionId: string | null) => {
+      if (!price || price.listPrice.amount === previousPrice?.listPrice.amount) return false
+      if (previousPrice) changes.priceChanges++
+      priceHistory.push({ modelId: id, versionId, price: price.listPrice, effectiveFrom: finishedAt, recordedAt: finishedAt, origin: 'automatic' })
+      return true
     }
+
+    const versions = buildVersions(id, e.trims, before?.versions ?? [], sourceUrl, finishedAt)
+    // When trims are published, their prices form the history; the headline price would double-count changes.
+    const priceChanged =
+      e.trims.length > 0
+        ? versions.map((v) => track(v.isAvailable ? v.price : null, before?.versions.find((b) => b.id === v.id)?.price, v.id)).some(Boolean)
+        : track(listedStartingPrice, before?.listedStartingPrice, null)
 
     const model: VehicleModel = {
       id,
@@ -149,7 +216,7 @@ export function buildSnapshot(input: RunInput): CollectedManufacturerSnapshot {
       status: 'active',
       description: before?.description ?? null,
       images: e.imageUrl ? [{ url: e.imageUrl, alt: { en: name }, kind: 'exterior', sourceUrl }] : [],
-      versions: before?.versions ?? [],
+      versions,
       listedStartingPrice,
       listedPowertrains: e.listedPowertrains,
       officialUrl: e.officialUrl,

@@ -1,3 +1,4 @@
+import { ChevronDown } from 'lucide-react'
 import { useLocale } from '../../hooks/useLocale'
 import type { VehicleModelSummary } from '../../types'
 import { localize } from '../../utils/localize'
@@ -18,6 +19,46 @@ function KeySpecs({ model }: { model: VehicleModelSummary }) {
   ].filter(Boolean)
   if (items.length === 0) return <p className="text-xs text-subtle">{t('vehicle.specsNotCollected')}</p>
   return <p className="text-xs text-muted">{items.join(' · ')}</p>
+}
+
+/** Expandable trim price table; prices first, so the card stays compact by default. */
+function TrimTable({ model }: { model: VehicleModelSummary }) {
+  const { t, plural, format } = useLocale()
+  const th = 'pb-1 text-[11px] font-medium text-subtle'
+  return (
+    <details className="group rounded-lg border border-border">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-medium text-fg hover:bg-surface-hover [&::-webkit-details-marker]:hidden">
+        {plural('vehicle.trims', model.trims.length)}
+        <ChevronDown aria-hidden className="size-4 text-subtle transition-transform group-open:rotate-180" />
+      </summary>
+      <div className="border-t border-border px-3 py-2">
+        <table className="w-full text-xs">
+          <thead>
+            <tr>
+              <th scope="col" className={`${th} text-start`}>{t('vehicle.trimName')}</th>
+              <th scope="col" className={`${th} text-end`}>{t('vehicle.trimPrice')}</th>
+              <th scope="col" className={`${th} text-end`}>{t('vehicle.trimTotal')}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-border">
+            {model.trims.map((trim) => (
+              <tr key={trim.id}>
+                <th scope="row" className="py-1.5 pe-2 text-start font-normal text-fg">
+                  <bdi dir="auto">{trim.name}</bdi>
+                </th>
+                <td className="py-1.5 text-end whitespace-nowrap text-muted tabular-nums">
+                  {trim.price ? format.money(trim.price) : t('common.notAvailable')}
+                </td>
+                <td className="py-1.5 ps-2 text-end font-medium whitespace-nowrap text-fg tabular-nums">
+                  {trim.total ? format.money(trim.total) : '—'}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  )
 }
 
 export function VehicleModelCard({ model }: { model: VehicleModelSummary }) {
@@ -77,6 +118,8 @@ export function VehicleModelCard({ model }: { model: VehicleModelSummary }) {
             <p className="text-sm text-muted">{t('common.priceNotPublished')}</p>
           )}
         </div>
+
+        {model.trims.length > 0 && <TrimTable model={model} />}
 
         <KeySpecs model={model} />
 

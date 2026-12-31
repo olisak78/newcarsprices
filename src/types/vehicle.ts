@@ -43,7 +43,8 @@ export interface VehicleVersion {
   name: string
   /** Manufacturer or importer trim code, when published. */
   code?: string | null
-  powertrain: Powertrain
+  /** Null when the source does not state the powertrain per trim. */
+  powertrain: Powertrain | null
   price: VehiclePrice | null
   specifications: VehicleSpecifications
   isAvailable: boolean
@@ -87,6 +88,15 @@ export interface VehicleKeySpecs {
   trunkCapacityL: number | null
 }
 
+/** Compact trim row for list cards. */
+export interface VehicleTrimSummary {
+  id: EntityId
+  name: string
+  price: Money | null
+  /** Price plus published additional costs; null when there are none. */
+  total: Money | null
+}
+
 /** Lightweight model representation for lists, cards and dashboards. */
 export interface VehicleModelSummary {
   id: EntityId
@@ -107,6 +117,8 @@ export interface VehicleModelSummary {
   startingPriceTotal: Money | null
   officialUrl: string | null
   versionCount: number
+  /** Available trims, cheapest first. */
+  trims: VehicleTrimSummary[]
   image: VehicleImage | null
   keySpecs: VehicleKeySpecs
   firstSeenAt: ISODateString

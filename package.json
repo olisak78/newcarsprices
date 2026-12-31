@@ -11,7 +11,8 @@
     "collect": "tsx collector/run.ts",
     "collect:mazda": "tsx collector/run.ts mazda",
     "collect:toyota": "tsx collector/run.ts toyota",
-    "collect:all": "tsx collector/run.ts mazda toyota"
+    "collect:all": "tsx collector/run.ts mazda toyota hyundai",
+    "collect:hyundai": "tsx collector/run.ts hyundai"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

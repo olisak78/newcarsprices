@@ -1,0 +1,3351 @@
+{
+  "schemaVersion": 1,
+  "manufacturerId": "hyundai",
+  "adapterId": "hyundai-il",
+  "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+  "baselineCollectedAt": "2026-12-31T13:16:22.484Z",
+  "publishedAt": "2026-12-31T13:16:22.484Z",
+  "models": [
+    {
+      "id": "hyundai-kona-hybrid",
+      "slug": "kona-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "KONA Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1772013951/konanhprices/konanhprices.png?_i=AA",
+          "alt": {
+            "en": "KONA Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-kona-hybrid-premium",
+          "modelId": "hyundai-kona-hybrid",
+          "name": "Premium",
+          "code": "1YW5K9A1TEV10100",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 176990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-kona-hybrid-pure",
+          "modelId": "hyundai-kona-hybrid",
+          "name": "Pure",
+          "code": "1YW5K9A1TEV10116",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 179991,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-kona-hybrid-ultimate",
+          "modelId": "hyundai-kona-hybrid",
+          "name": "Ultimate",
+          "code": "1YW5K9A1TEV10118",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 186991,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-kona-hybrid-n-line",
+          "modelId": "hyundai-kona-hybrid",
+          "name": "N-Line",
+          "code": "1YW5K9A1TEV10121",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 207990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 176990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/kona-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-kona-electric",
+      "slug": "kona-electric",
+      "manufacturerId": "hyundai",
+      "name": "KONA Electric",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887311/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fkonaev/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fkonaev.png?_i=AA",
+          "alt": {
+            "en": "KONA Electric"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-kona-electric-pure",
+          "modelId": "hyundai-kona-electric",
+          "name": "Pure",
+          "code": "7FW5ZHZ7Z0136",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 174990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-kona-electric-ultimate",
+          "modelId": "hyundai-kona-electric",
+          "name": "Ultimate",
+          "code": "7FW5ZHZ7Z0137",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 184990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 174990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "electric"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/kona-electric/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-tucson-phev",
+      "slug": "tucson-phev",
+      "manufacturerId": "hyundai",
+      "name": "TUCSON PHEV",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1786953512/pricing1/pricing1.png?_i=AA",
+          "alt": {
+            "en": "TUCSON PHEV"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-tucson-phev-one",
+          "modelId": "hyundai-tucson-phev",
+          "name": "One",
+          "code": "JFW5D5G1FEV20175",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 199990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-tucson-phev-icon",
+          "modelId": "hyundai-tucson-phev",
+          "name": "Icon",
+          "code": "JFW5D5G1FEV20176",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 229991,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 199990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "plug_in_hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/tucson-phev/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-tucson-hybrid",
+      "slug": "tucson-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "TUCSON Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1772013375/tucsonhprices/tucsonhprices.png?_i=AA",
+          "alt": {
+            "en": "TUCSON Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-tucson-hybrid-one-4x2",
+          "modelId": "hyundai-tucson-hybrid",
+          "name": "One 4X2",
+          "code": "JFW5D5G1FEV10164",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 189990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-tucson-hybrid-pro-4x2",
+          "modelId": "hyundai-tucson-hybrid",
+          "name": "Pro 4X2",
+          "code": "JFW5D5G1FEV10165",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 209990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-tucson-hybrid-icon-4x2",
+          "modelId": "hyundai-tucson-hybrid",
+          "name": "Icon 4X2",
+          "code": "JFW5D5G1FEV10166",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 219990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 189990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/tucson-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-venue",
+      "slug": "venue",
+      "manufacturerId": "hyundai",
+      "name": "VENUE",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779888424/1%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fvenue/1%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fvenue.png?_i=AA",
+          "alt": {
+            "en": "VENUE"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-venue-prime",
+          "modelId": "hyundai-venue",
+          "name": "Prime",
+          "code": "SNW5D561V0041",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 129900,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 1745,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-venue-pure",
+          "modelId": "hyundai-venue",
+          "name": "Pure",
+          "code": "SNW5D561V0096",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 129990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 1745,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-venue-ultimate",
+          "modelId": "hyundai-venue",
+          "name": "Ultimate",
+          "code": "SNW5D561V0097",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 144990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2076,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 129900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/venue/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-ioniq5",
+      "slug": "ioniq5",
+      "manufacturerId": "hyundai",
+      "name": "IONIQ 5",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887664/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq5/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq5.png?_i=AA",
+          "alt": {
+            "en": "IONIQ 5"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-ioniq5-pure",
+          "modelId": "hyundai-ioniq5",
+          "name": "Pure",
+          "code": "GIW5ZHZ7Z0122",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 214990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-ioniq5-ultra",
+          "modelId": "hyundai-ioniq5",
+          "name": "Ultra",
+          "code": "GIW5ZHZ7Z0123",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 229990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-ioniq5-excellence",
+          "modelId": "hyundai-ioniq5",
+          "name": "Excellence",
+          "code": "GIW5ZHZ7Z0124",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 247990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 3899,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 214990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/ioniq5/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-ioniq6",
+      "slug": "ioniq6",
+      "manufacturerId": "hyundai",
+      "name": "IONIQ 6",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887731/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq6/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq6.png?_i=AA",
+          "alt": {
+            "en": "IONIQ 6"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-ioniq6-ultra",
+          "modelId": "hyundai-ioniq6",
+          "name": "Ultra",
+          "code": "ALS4ZHZ7Z0130",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 224990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-ioniq6-excellence",
+          "modelId": "hyundai-ioniq6",
+          "name": "Excellence",
+          "code": "ALS4ZHZ7Z0131",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 247990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 3899,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 224990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/ioniq6/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-sonata-hybrid",
+      "slug": "sonata-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "SONATA Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887807/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fsonata/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fsonata.png?_i=AA",
+          "alt": {
+            "en": "SONATA Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-sonata-hybrid-luxury",
+          "modelId": "hyundai-sonata-hybrid",
+          "name": "Luxury",
+          "code": "HTS42JA1FEV12048",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 219990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-sonata-hybrid-limited",
+          "modelId": "hyundai-sonata-hybrid",
+          "name": "Limited",
+          "code": "HTS42JA1FEV12049",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 234990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 219990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/sonata-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-elantra-hybrid",
+      "slug": "elantra-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "ELANTRA Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887867/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Felantra/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Felantra.png?_i=AA",
+          "alt": {
+            "en": "ELANTRA Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-elantra-hybrid-prime",
+          "modelId": "hyundai-elantra-hybrid",
+          "name": "Prime",
+          "code": "1VS4K6A1TEV10001",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 169990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-elantra-hybrid-premium",
+          "modelId": "hyundai-elantra-hybrid",
+          "name": "Premium",
+          "code": "1VS4K6A1TEV12032",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 177991,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-elantra-hybrid-supreme",
+          "modelId": "hyundai-elantra-hybrid",
+          "name": "Supreme",
+          "code": "1VS4K6A1TEV12033",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 181990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2450,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-elantra-hybrid-luxury",
+          "modelId": "hyundai-elantra-hybrid",
+          "name": "Luxury",
+          "code": "1VS4K6A1TEV12034",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 188990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 169990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/elantra-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-santa-fe-hybrid",
+      "slug": "santa-fe-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "SANTA FE Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779887926/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fsantafe/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fsantafe.png?_i=AA",
+          "alt": {
+            "en": "SANTA FE Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-santa-fe-hybrid-ultimate",
+          "modelId": "hyundai-santa-fe-hybrid",
+          "name": "Ultimate",
+          "code": "HKW7D5G1FEV10142",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 329990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 3899,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-santa-fe-hybrid-excellence",
+          "modelId": "hyundai-santa-fe-hybrid",
+          "name": "Excellence",
+          "code": "HKW7D5G1FEV10125",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 359990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 329990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/santa-fe-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-palisade-hybrid",
+      "slug": "palisade-hybrid",
+      "manufacturerId": "hyundai",
+      "name": "PALISADE Hybrid",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779024606/trim-levels_desktop01-3_31168dffa1/trim-levels_desktop01-3_31168dffa1.png?_i=AA",
+          "alt": {
+            "en": "PALISADE Hybrid"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-palisade-hybrid-excellence-8-seats",
+          "modelId": "hyundai-palisade-hybrid",
+          "name": "Excellence 8 Seats",
+          "code": "9UW8L9G1F0129",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 349990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-palisade-hybrid-calligraphy-4x2",
+          "modelId": "hyundai-palisade-hybrid",
+          "name": "Calligraphy 4x2",
+          "code": "9UW7L9G1F0140",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 389990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-palisade-hybrid-calligraphy-4x4",
+          "modelId": "hyundai-palisade-hybrid",
+          "name": "Calligraphy 4x4",
+          "code": "9UW7L9G1G0139",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 410990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 349990,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [
+        "hybrid"
+      ],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/palisade-hybrid/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-ioniq9",
+      "slug": "ioniq9",
+      "manufacturerId": "hyundai",
+      "name": "IONIQ 9",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779888004/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq9/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Fioniq9.png?_i=AA",
+          "alt": {
+            "en": "IONIQ 9"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-ioniq9-excellence",
+          "modelId": "hyundai-ioniq9",
+          "name": "Excellence",
+          "code": "GOW7ZHZ7Z0132",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 354991,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-ioniq9-calligraphy",
+          "modelId": "hyundai-ioniq9",
+          "name": "Calligraphy",
+          "code": "GOW6YBZ7Z0133",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 409990,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 354991,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/ioniq9/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-ioniq6n",
+      "slug": "ioniq6n",
+      "manufacturerId": "hyundai",
+      "name": "IONIQ 6 N",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1791276007/pricing-page-1/pricing-page-1.png?_i=AA",
+          "alt": {
+            "en": "IONIQ 6 N"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-ioniq6n-performance",
+          "modelId": "hyundai-ioniq6n",
+          "name": "Performance",
+          "code": "8DS4YDZ7Z0147",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 399900,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 399900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/ioniq6n/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-ioniq5n",
+      "slug": "ioniq5n",
+      "manufacturerId": "hyundai",
+      "name": "IONIQ 5 N",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1781088040/HME_NE_N_360_EXT_XGE-Performance-Blue-Matte_52910NI000_11-1_262146b099-1/HME_NE_N_360_EXT_XGE-Performance-Blue-Matte_52910NI000_11-1_262146b099-1.png?_i=AA",
+          "alt": {
+            "en": "IONIQ 5 N"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-ioniq5n-performance",
+          "modelId": "hyundai-ioniq5n",
+          "name": "Performance",
+          "code": "9IW5YDZ7Z2042",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 409900,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 5499,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 409900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/ioniq5n/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "id": "hyundai-elantran",
+      "slug": "elantran",
+      "manufacturerId": "hyundai",
+      "name": "ELANTRA N",
+      "modelYear": null,
+      "category": null,
+      "status": "active",
+      "description": null,
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/colmobil/images/f_auto,q_auto/v1779888117/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Felantran/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9Felantran.png?_i=AA",
+          "alt": {
+            "en": "ELANTRA N"
+          },
+          "kind": "exterior",
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/"
+        }
+      ],
+      "versions": [
+        {
+          "id": "hyundai-elantran-performance-ibs4l5g170061",
+          "modelId": "hyundai-elantran",
+          "name": "Performance ידני",
+          "code": "IBS4L5G170061",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 224900,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        },
+        {
+          "id": "hyundai-elantran-performance-ibs4l5g1m0060",
+          "modelId": "hyundai-elantran",
+          "name": "Performance אוטומט",
+          "code": "IBS4L5G1M0060",
+          "powertrain": null,
+          "price": {
+            "listPrice": {
+              "amount": 234900,
+              "currency": "ILS"
+            },
+            "validFrom": "2026-12-31T13:16:22.484Z",
+            "validUntil": null,
+            "additionalCosts": [
+              {
+                "kind": "licensing_fee",
+                "label": {
+                  "en": "Licensing fee (incl. VAT)",
+                  "he": "אגרת רישוי (כולל מע\"מ)"
+                },
+                "amount": {
+                  "amount": 2786,
+                  "currency": "ILS"
+                }
+              }
+            ],
+            "conditions": null,
+            "provenance": {
+              "origin": "automatic",
+              "sourceId": null,
+              "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+              "extractionStatus": "success",
+              "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+              "lastVerifiedAt": null,
+              "verifiedBy": null
+            }
+          },
+          "specifications": {
+            "capacity": {},
+            "engine": {},
+            "transmission": {},
+            "performance": {},
+            "electric": null,
+            "dimensions": {},
+            "safetyRatings": {},
+            "equipment": {}
+          },
+          "isAvailable": true,
+          "provenance": {
+            "origin": "automatic",
+            "sourceId": null,
+            "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+            "extractionStatus": "success",
+            "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+            "lastVerifiedAt": null,
+            "verifiedBy": null
+          }
+        }
+      ],
+      "listedStartingPrice": {
+        "listPrice": {
+          "amount": 224900,
+          "currency": "ILS"
+        },
+        "validFrom": "2026-12-31T13:16:22.484Z",
+        "validUntil": null,
+        "additionalCosts": [],
+        "conditions": null,
+        "provenance": {
+          "origin": "automatic",
+          "sourceId": null,
+          "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+          "extractionStatus": "success",
+          "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+          "lastVerifiedAt": null,
+          "verifiedBy": null
+        }
+      },
+      "listedPowertrains": [],
+      "officialUrl": "https://www.hyundaimotors.co.il/models/elantran/",
+      "firstSeenAt": "2026-12-31T13:16:22.484Z",
+      "updatedAt": "2026-12-31T13:16:22.484Z",
+      "provenance": {
+        "origin": "automatic",
+        "sourceId": null,
+        "sourceUrl": "https://www.hyundaimotors.co.il/prices/",
+        "extractionStatus": "success",
+        "lastExtractedAt": "2026-12-31T13:16:22.484Z",
+        "lastVerifiedAt": null,
+        "verifiedBy": null
+      }
+    }
+  ],
+  "priceHistory": [
+    {
+      "modelId": "hyundai-kona-hybrid",
+      "versionId": "hyundai-kona-hybrid-premium",
+      "price": {
+        "amount": 176990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-kona-hybrid",
+      "versionId": "hyundai-kona-hybrid-pure",
+      "price": {
+        "amount": 179991,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-kona-hybrid",
+      "versionId": "hyundai-kona-hybrid-ultimate",
+      "price": {
+        "amount": 186991,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-kona-hybrid",
+      "versionId": "hyundai-kona-hybrid-n-line",
+      "price": {
+        "amount": 207990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-kona-electric",
+      "versionId": "hyundai-kona-electric-pure",
+      "price": {
+        "amount": 174990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-kona-electric",
+      "versionId": "hyundai-kona-electric-ultimate",
+      "price": {
+        "amount": 184990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-tucson-phev",
+      "versionId": "hyundai-tucson-phev-one",
+      "price": {
+        "amount": 199990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-tucson-phev",
+      "versionId": "hyundai-tucson-phev-icon",
+      "price": {
+        "amount": 229991,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-tucson-hybrid",
+      "versionId": "hyundai-tucson-hybrid-one-4x2",
+      "price": {
+        "amount": 189990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-tucson-hybrid",
+      "versionId": "hyundai-tucson-hybrid-pro-4x2",
+      "price": {
+        "amount": 209990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-tucson-hybrid",
+      "versionId": "hyundai-tucson-hybrid-icon-4x2",
+      "price": {
+        "amount": 219990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-venue",
+      "versionId": "hyundai-venue-prime",
+      "price": {
+        "amount": 129900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-venue",
+      "versionId": "hyundai-venue-pure",
+      "price": {
+        "amount": 129990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-venue",
+      "versionId": "hyundai-venue-ultimate",
+      "price": {
+        "amount": 144990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq5",
+      "versionId": "hyundai-ioniq5-pure",
+      "price": {
+        "amount": 214990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq5",
+      "versionId": "hyundai-ioniq5-ultra",
+      "price": {
+        "amount": 229990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq5",
+      "versionId": "hyundai-ioniq5-excellence",
+      "price": {
+        "amount": 247990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq6",
+      "versionId": "hyundai-ioniq6-ultra",
+      "price": {
+        "amount": 224990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq6",
+      "versionId": "hyundai-ioniq6-excellence",
+      "price": {
+        "amount": 247990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-sonata-hybrid",
+      "versionId": "hyundai-sonata-hybrid-luxury",
+      "price": {
+        "amount": 219990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-sonata-hybrid",
+      "versionId": "hyundai-sonata-hybrid-limited",
+      "price": {
+        "amount": 234990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantra-hybrid",
+      "versionId": "hyundai-elantra-hybrid-prime",
+      "price": {
+        "amount": 169990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantra-hybrid",
+      "versionId": "hyundai-elantra-hybrid-premium",
+      "price": {
+        "amount": 177991,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantra-hybrid",
+      "versionId": "hyundai-elantra-hybrid-supreme",
+      "price": {
+        "amount": 181990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantra-hybrid",
+      "versionId": "hyundai-elantra-hybrid-luxury",
+      "price": {
+        "amount": 188990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-santa-fe-hybrid",
+      "versionId": "hyundai-santa-fe-hybrid-ultimate",
+      "price": {
+        "amount": 329990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-santa-fe-hybrid",
+      "versionId": "hyundai-santa-fe-hybrid-excellence",
+      "price": {
+        "amount": 359990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-palisade-hybrid",
+      "versionId": "hyundai-palisade-hybrid-excellence-8-seats",
+      "price": {
+        "amount": 349990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-palisade-hybrid",
+      "versionId": "hyundai-palisade-hybrid-calligraphy-4x2",
+      "price": {
+        "amount": 389990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-palisade-hybrid",
+      "versionId": "hyundai-palisade-hybrid-calligraphy-4x4",
+      "price": {
+        "amount": 410990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq9",
+      "versionId": "hyundai-ioniq9-excellence",
+      "price": {
+        "amount": 354991,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq9",
+      "versionId": "hyundai-ioniq9-calligraphy",
+      "price": {
+        "amount": 409990,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq6n",
+      "versionId": "hyundai-ioniq6n-performance",
+      "price": {
+        "amount": 399900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-ioniq5n",
+      "versionId": "hyundai-ioniq5n-performance",
+      "price": {
+        "amount": 409900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantran",
+      "versionId": "hyundai-elantran-performance-ibs4l5g170061",
+      "price": {
+        "amount": 224900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    },
+    {
+      "modelId": "hyundai-elantran",
+      "versionId": "hyundai-elantran-performance-ibs4l5g1m0060",
+      "price": {
+        "amount": 234900,
+        "currency": "ILS"
+      },
+      "effectiveFrom": "2026-12-31T13:16:22.484Z",
+      "recordedAt": "2026-12-31T13:16:22.484Z",
+      "origin": "automatic"
+    }
+  ],
+  "status": {
+    "manufacturerId": "hyundai",
+    "adapterId": "hyundai-il",
+    "state": "healthy",
+    "lastAttemptAt": "2026-12-31T13:16:22.484Z",
+    "lastSuccessAt": "2026-12-31T13:16:22.484Z",
+    "nextScheduledAt": "2027-01-01T13:16:22.484Z",
+    "modelsFound": 15,
+    "openIssueCount": 0,
+    "requiresManualIntervention": false
+  },
+  "lastRun": {
+    "id": "hyundai-il-20261231T131620291Z",
+    "manufacturerId": "hyundai",
+    "adapterId": "hyundai-il",
+    "startedAt": "2026-12-31T13:16:20.291Z",
+    "finishedAt": "2026-12-31T13:16:22.484Z",
+    "status": "success",
+    "modelsExtracted": 15,
+    "versionsExtracted": 0,
+    "changes": {
+      "newModels": 15,
+      "removedModels": 0,
+      "priceChanges": 0,
+      "specificationChanges": 0
+    },
+    "issues": [],
+    "published": true
+  }
+}
